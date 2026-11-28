@@ -1,0 +1,1873 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Trillion-Dollar Return: Jensen Huang & NVDA Market Shockwave (Nov 23, 2026)</title>
+
+  <!-- Open Graph & Twitter/X Social Sharing Meta Tags -->
+  <!-- NOTE: After exporting your 2x retina card via "Download PNG", save it as og-card.png in your repo and replace the og:image / twitter:image URLs below with your live hosted URL -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="The Trillion-Dollar Return: Jensen Huang’s Reinstatement (+$952B Record)" />
+  <meta property="og:description" content="On Nov 23, 2026, Nvidia surged +31.48% to add $952B in closing market cap (+$990B intraday peak)—more than 2.1x the previous all-time corporate record." />
+  <meta property="og:image" content="https://placehold.co/1200x675/070b12/76b900?text=NVDA+%2B%24952B+Single-Day+Record+(Nov+23,+2026)" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="The Trillion-Dollar Return: Jensen Huang & NVDA (+$952B Single-Day Gain)" />
+  <meta name="twitter:description" content="Largest single-day valuation gain in financial history: NVDA +$952B close (+$990B peak), QQQ ~+8% open gap, SOXX +15%, and the U.S. revenue disclosure shift." />
+  <meta name="twitter:image" content="https://placehold.co/1200x675/070b12/76b900?text=NVDA+%2B%24952B+Single-Day+Record+(Nov+23,+2026)" />
+
+  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-void: #05080f;
+      --bg-shell: #0a101d;
+      --bg-panel: rgba(14, 22, 38, 0.78);
+      --bg-inset: rgba(7, 12, 22, 0.88);
+      --border-subtle: rgba(148, 163, 184, 0.15);
+      --border-nv: rgba(118, 185, 0, 0.36);
+      --nv-green: #76b900;
+      --nv-emerald: #10b981;
+      --gold: #fbbf24;
+      --amber: #f59e0b;
+      --rose: #f43f5e;
+      --sky: #38bdf8;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --text-dim: #64748b;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'JetBrains Mono', monospace;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      font-family: var(--font-sans);
+      color: var(--text-main);
+      background:
+        radial-gradient(circle at 15% 10%, rgba(118, 185, 0, 0.14) 0%, transparent 42%),
+        radial-gradient(circle at 86% 18%, rgba(245, 158, 11, 0.11) 0%, transparent 40%),
+        radial-gradient(circle at 50% 92%, rgba(16, 185, 129, 0.08) 0%, transparent 48%),
+        var(--bg-void);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px 16px;
+      overflow-x: hidden;
+    }
+
+    /* Top Control Bar */
+    .control-bar {
+      width: 100%;
+      max-width: 1360px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+      padding: 0 4px;
+    }
+
+    .status-indicator {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .pulse-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--nv-green);
+      box-shadow: 0 0 10px var(--nv-green);
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.88); }
+    }
+
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 9px 15px;
+      border-radius: 12px;
+      font-family: var(--font-sans);
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      background: rgba(15, 23, 42, 0.9);
+      color: var(--text-main);
+      transition: transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn:hover {
+      background: rgba(30, 41, 59, 0.95);
+      border-color: rgba(118, 185, 0, 0.55);
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      background: linear-gradient(95deg, #76b900 0%, #10b981 100%);
+      color: #041008;
+      border: none;
+      box-shadow: 0 8px 22px rgba(118, 185, 0, 0.25);
+    }
+
+    .btn-primary:hover {
+      background: linear-gradient(95deg, #84cc16 0%, #34d399 100%);
+    }
+
+    /* Screenshot Mode */
+    body.screenshot-active .no-screenshot {
+      display: none !important;
+    }
+
+    body.screenshot-active {
+      padding: 16px;
+    }
+
+    .exit-screenshot-pill {
+      display: none;
+      position: fixed;
+      bottom: 18px;
+      right: 18px;
+      z-index: 9000;
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 700;
+      background: rgba(9, 14, 26, 0.92);
+      color: var(--nv-green);
+      border: 1px solid rgba(118, 185, 0, 0.55);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.75);
+      cursor: pointer;
+    }
+
+    body.screenshot-active .exit-screenshot-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* Toast Banner */
+    .toast-banner {
+      position: fixed;
+      top: 18px;
+      left: 50%;
+      transform: translateX(-50%) translateY(-16px);
+      opacity: 0;
+      pointer-events: none;
+      z-index: 9500;
+      padding: 10px 18px;
+      border-radius: 12px;
+      background: rgba(9, 14, 26, 0.96);
+      border: 1px solid rgba(118, 185, 0, 0.6);
+      color: #a7f3d0;
+      font-size: 13px;
+      font-weight: 600;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.8);
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    .toast-banner.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* Main 16:9 Shareable Infographic Card */
+    .dashboard-card {
+      width: 100%;
+      max-width: 1360px;
+      background: linear-gradient(165deg, #0d1526 0%, #080d18 58%, #0a1320 100%);
+      border: 1px solid var(--border-nv);
+      border-radius: 26px;
+      padding: 24px 28px;
+      box-shadow:
+        0 28px 80px -16px rgba(0, 0, 0, 0.9),
+        0 0 44px -12px rgba(118, 185, 0, 0.18);
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Entrance Animation Classes */
+    .reveal-item {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal-item.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Header */
+    .card-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid rgba(30, 41, 59, 0.9);
+    }
+
+    .brand-lockup {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .emblem-box {
+      width: 48px;
+      height: 48px;
+      border-radius: 15px;
+      background: linear-gradient(135deg, #76b900, #10b981, #fbbf24);
+      padding: 1.5px;
+      flex-shrink: 0;
+      box-shadow: 0 8px 20px rgba(118, 185, 0, 0.2);
+    }
+
+    .emblem-inner {
+      width: 100%;
+      height: 100%;
+      border-radius: 13.5px;
+      background: #060a12;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .eyebrow-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+
+    .badge-nv {
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      background: rgba(118, 185, 0, 0.16);
+      color: #a3e635;
+      border: 1px solid rgba(118, 185, 0, 0.38);
+    }
+
+    .date-tag {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--text-muted);
+    }
+
+    .main-title {
+      font-size: clamp(20px, 2.3vw, 28px);
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+    }
+
+    .shimmer-text {
+      background: linear-gradient(90deg, #a3e635 0%, #34d399 48%, #fbbf24 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .ticker-pill {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background: var(--bg-inset);
+      border: 1px solid rgba(51, 65, 85, 0.7);
+      border-radius: 16px;
+      padding: 10px 16px;
+    }
+
+    .ticker-label {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      margin-bottom: 2px;
+    }
+
+    .ticker-val {
+      font-family: var(--font-mono);
+      font-size: 21px;
+      font-weight: 800;
+      color: #ffffff;
+    }
+
+    .ticker-chg {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--nv-green);
+    }
+
+    .ticker-divider {
+      width: 1px;
+      height: 32px;
+      background: rgba(51, 65, 85, 0.8);
+    }
+
+    /* Hero KPI Banner */
+    .hero-banner {
+      margin-top: 16px;
+      border-radius: 18px;
+      padding: 16px 20px;
+      background: linear-gradient(95deg, rgba(118, 185, 0, 0.17) 0%, rgba(16, 185, 129, 0.13) 50%, rgba(245, 158, 11, 0.15) 100%);
+      border: 1px solid rgba(118, 185, 0, 0.45);
+      box-shadow: inset 0 0 28px rgba(118, 185, 0, 0.1);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .hero-copy {
+      max-width: 780px;
+    }
+
+    .record-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(245, 158, 11, 0.15);
+      border: 1px solid rgba(251, 191, 36, 0.42);
+      color: #fde68a;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      margin-bottom: 8px;
+    }
+
+    .hero-desc {
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: #e2e8f0;
+    }
+
+    .hero-kpis {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      background: rgba(6, 10, 18, 0.86);
+      border: 1px solid rgba(118, 185, 0, 0.35);
+      border-radius: 16px;
+      padding: 12px 18px;
+      flex-shrink: 0;
+    }
+
+    .kpi-big {
+      font-family: var(--font-mono);
+      font-size: clamp(26px, 2.8vw, 36px);
+      font-weight: 900;
+      letter-spacing: -0.03em;
+      line-height: 1.05;
+    }
+
+    .kpi-sub {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    /* Main Analytical Grid */
+    .main-grid {
+      margin-top: 16px;
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .col-left {
+      grid-column: span 7;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .col-right {
+      grid-column: span 5;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    @media (max-width: 1060px) {
+      .col-left, .col-right {
+        grid-column: span 12;
+      }
+      .dashboard-card {
+        padding: 18px 16px;
+      }
+    }
+
+    .panel {
+      background: var(--bg-panel);
+      border: 1px solid var(--border-subtle);
+      border-radius: 18px;
+      padding: 16px 18px;
+      backdrop-filter: blur(10px);
+    }
+
+    .panel-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .panel-title {
+      font-size: 15px;
+      font-weight: 800;
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    .panel-subtitle {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .pill-tag {
+      padding: 4px 10px;
+      border-radius: 8px;
+      background: rgba(9, 14, 26, 0.9);
+      border: 1px solid rgba(51, 65, 85, 0.8);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      color: #a3e635;
+    }
+
+    /* Interactive Stock Trajectory Canvas Container */
+    .canvas-wrapper {
+      position: relative;
+      width: 100%;
+      height: 235px;
+      border-radius: 12px;
+      background: rgba(6, 10, 18, 0.55);
+      border: 1px solid rgba(30, 41, 59, 0.7);
+      overflow: hidden;
+    }
+
+    #stock-canvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+      cursor: crosshair;
+    }
+
+    /* Historical Comparison Bars */
+    .bar-list {
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+    }
+
+    .bar-item {
+      cursor: pointer;
+      padding: 6px 8px;
+      margin: -6px -8px;
+      border-radius: 12px;
+      transition: background 0.15s ease;
+    }
+
+    .bar-item:hover {
+      background: rgba(30, 41, 59, 0.45);
+    }
+
+    .bar-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 13px;
+      margin-bottom: 6px;
+    }
+
+    .bar-name {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      color: #f1f5f9;
+    }
+
+    .rank-badge {
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 900;
+    }
+
+    .rank-1 {
+      background: var(--nv-green);
+      color: #051409;
+    }
+
+    .rank-other {
+      background: #1e293b;
+      color: #cbd5e1;
+    }
+
+    .bar-track {
+      width: 100%;
+      height: 26px;
+      border-radius: 10px;
+      background: rgba(6, 10, 18, 0.95);
+      border: 1px solid rgba(51, 65, 85, 0.75);
+      padding: 3px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .bar-track.sm {
+      height: 19px;
+      border-radius: 8px;
+    }
+
+    .bar-peak-ghost {
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 100%;
+      background: rgba(251, 191, 36, 0.16);
+      border-right: 2px dashed var(--gold);
+    }
+
+    .bar-fill {
+      height: 100%;
+      border-radius: 7px;
+      width: 0%;
+      transition: width 0.95s cubic-bezier(0.22, 1, 0.36, 1);
+      position: relative;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      padding-right: 10px;
+    }
+
+    .bar-fill-nv {
+      background: linear-gradient(90deg, #76b900 0%, #10b981 58%, #fbbf24 100%);
+      box-shadow: 0 0 18px rgba(118, 185, 0, 0.45);
+    }
+
+    .bar-fill-msft {
+      background: linear-gradient(90deg, #0284c7 0%, #38bdf8 100%);
+    }
+
+    .bar-fill-nv2 {
+      background: linear-gradient(90deg, #047857 0%, #34d399 100%);
+    }
+
+    .bar-fill-label {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 900;
+      color: #041008;
+    }
+
+    /* Macro Index Cards */
+    .index-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .index-card {
+      background: var(--bg-inset);
+      border: 1px solid rgba(51, 65, 85, 0.7);
+      border-radius: 14px;
+      padding: 13px 14px;
+      cursor: pointer;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .index-card:hover {
+      border-color: rgba(118, 185, 0, 0.6);
+      transform: translateY(-1px);
+    }
+
+    .index-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 4px;
+    }
+
+    .index-sym {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 800;
+      color: #cbd5e1;
+    }
+
+    .index-chip {
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-family: var(--font-mono);
+      font-size: 9.5px;
+      font-weight: 800;
+    }
+
+    .index-val {
+      font-family: var(--font-mono);
+      font-size: 26px;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+    }
+
+    .index-note {
+      font-size: 11.5px;
+      color: #cbd5e1;
+      margin-top: 4px;
+      line-height: 1.35;
+    }
+
+    .macro-strip {
+      margin-top: 12px;
+      padding: 9px 12px;
+      border-radius: 11px;
+      background: rgba(7, 12, 22, 0.85);
+      border: 1px solid rgba(30, 41, 59, 0.9);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 11.5px;
+      color: #cbd5e1;
+    }
+
+    /* Geographic Revenue Toggle */
+    .toggle-group {
+      display: inline-flex;
+      background: #060a12;
+      border: 1px solid rgba(51, 65, 85, 0.85);
+      border-radius: 11px;
+      padding: 3px;
+      gap: 2px;
+    }
+
+    .toggle-btn {
+      padding: 5px 10px;
+      border-radius: 8px;
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .toggle-btn.active-hq {
+      background: var(--nv-green);
+      color: #051409;
+    }
+
+    .toggle-btn.active-billing {
+      background: var(--gold);
+      color: #0f0a02;
+    }
+
+    .geo-rows {
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      margin-top: 10px;
+    }
+
+    .geo-row {
+      cursor: pointer;
+      padding: 4px 6px;
+      margin: -4px -6px;
+      border-radius: 10px;
+      transition: background 0.15s ease;
+    }
+
+    .geo-row:hover {
+      background: rgba(30, 41, 59, 0.42);
+    }
+
+    .geo-row-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      margin-bottom: 4px;
+    }
+
+    .geo-track {
+      width: 100%;
+      height: 13px;
+      border-radius: 999px;
+      background: #060a12;
+      border: 1px solid rgba(51, 65, 85, 0.75);
+      padding: 2px;
+      overflow: hidden;
+    }
+
+    .geo-fill {
+      height: 100%;
+      border-radius: 999px;
+      width: 0%;
+      transition: width 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .insight-box {
+      margin-top: 14px;
+      padding: 11px 13px;
+      border-radius: 12px;
+      background: var(--bg-inset);
+      border: 1px solid rgba(30, 41, 59, 0.9);
+      font-size: 11.5px;
+      line-height: 1.5;
+      color: #cbd5e1;
+    }
+
+    /* Footer */
+    .card-footer {
+      margin-top: 16px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(30, 41, 59, 0.85);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    /* CRITICAL HOVER FIX: Tooltip is strictly pointer-events: none and hardware-accelerated */
+    #tooltip {
+      position: fixed;
+      top: 0;
+      left: 0;
+      pointer-events: none !important;
+      z-index: 9999;
+      max-width: 290px;
+      padding: 11px 13px;
+      border-radius: 12px;
+      background: rgba(7, 12, 24, 0.97);
+      border: 1px solid rgba(118, 185, 0, 0.65);
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.85);
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.12s ease;
+      will-change: transform, opacity;
+    }
+
+    #tooltip.visible {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .tt-title {
+      font-size: 12px;
+      font-weight: 800;
+      color: #ffffff;
+      margin-bottom: 3px;
+    }
+
+    .tt-metric {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 800;
+      color: #a3e635;
+      margin-bottom: 4px;
+    }
+
+    .tt-detail {
+      font-size: 11.5px;
+      line-height: 1.4;
+      color: #cbd5e1;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Controls Bar (Hidden in Screenshot Mode) -->
+  <div class="control-bar no-screenshot">
+    <div class="status-indicator">
+      <span class="pulse-dot"></span>
+      <span>X-Shareable Infographic Canvas (16:9 Optimized • Hover chart points or bars for verified telemetry)</span>
+    </div>
+
+    <div class="btn-group">
+      <button id="btn-replay" type="button" class="btn">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#76b900" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="1 4 1 10 7 10"></polyline>
+          <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path>
+        </svg>
+        <span>Replay Intro</span>
+      </button>
+
+      <button id="btn-export-png" type="button" class="btn">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#76b900" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+          <polyline points="7 10 12 15 17 10"></polyline>
+          <line x1="12" y1="15" x2="12" y2="3"></line>
+        </svg>
+        <span>Download PNG</span>
+      </button>
+
+      <button id="btn-screenshot" type="button" class="btn btn-primary">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+          <circle cx="12" cy="13" r="4"></circle>
+        </svg>
+        <span>Screenshot Mode</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Exit Screenshot Mode Floating Pill -->
+  <button id="btn-exit-screenshot" type="button" class="exit-screenshot-pill">
+    Exit Screenshot Mode (Esc)
+  </button>
+
+  <!-- Toast Notification -->
+  <div id="toast-banner" class="toast-banner"></div>
+
+  <!-- MAIN 16:9 X-SHAREABLE INFOGRAPHIC CARD -->
+  <main id="capture-card" class="dashboard-card">
+
+    <!-- Header -->
+    <header class="card-header reveal-item">
+      <div class="brand-lockup">
+        <div class="emblem-box">
+          <div class="emblem-inner">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none">
+              <path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6-10-6-10-6z" stroke="#76b900" stroke-width="2.1"/>
+              <circle cx="12" cy="12" r="3.3" fill="#fbbf24"/>
+              <path d="M12 2.5v2M12 19.5v2M4.5 6.5l1.5 1M18 16.5l1.5 1" stroke="#10b981" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </div>
+        <div>
+          <div class="eyebrow-row">
+            <span class="badge-nv">NASDAQ: NVDA • MARKET SHOCKWAVE</span>
+            <span class="date-tag">NOVEMBER 23, 2026</span>
+          </div>
+          <h1 class="main-title">
+            The Trillion-Dollar Return: <span class="shimmer-text">Jensen Huang’s Reinstatement</span>
+          </h1>
+        </div>
+      </div>
+
+      <div class="ticker-pill">
+        <div>
+          <div class="ticker-label">NVDA Close (Nov 23)</div>
+          <div>
+            <span class="ticker-val">$165.05</span>
+            <span class="ticker-chg">+31.48%</span>
+          </div>
+        </div>
+        <div class="ticker-divider"></div>
+        <div>
+          <div class="ticker-label">Intraday Peak (9:57 AM)</div>
+          <div>
+            <span class="ticker-val" style="font-size: 18px; color: #fbbf24;">$166.35</span>
+            <span class="ticker-chg" style="color: #fde68a;">(+33.0%)</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Section 1: Hero KPI Banner -->
+    <section class="hero-banner reveal-item">
+      <div class="hero-copy">
+        <div class="record-pill">
+          <svg width="13" height="13" viewBox="0 0 20 20" fill="#fbbf24">
+            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+          </svg>
+          <span>LARGEST SINGLE-DAY VALUATION GAIN IN HISTORY</span>
+        </div>
+        <p class="hero-desc">
+          Following the Board’s 8:55 AM ET unanimous reinstatement of founder Jensen Huang, Nvidia added <strong style="color:#fff;">$952 Billion</strong> in closing market cap (<strong style="color:#fde68a;">+$990B intraday peak</strong>)—more than <strong style="color:#a3e635;">2.1× the previous all-time record</strong> ($450B by Microsoft on July 30, 2026) and NVDA’s biggest 1-day percentage surge since May 2003.
+        </p>
+      </div>
+
+      <div class="hero-kpis">
+        <div>
+          <div class="ticker-label">Closing Cap Added</div>
+          <div class="kpi-big shimmer-text">+$952B</div>
+          <div class="kpi-sub">+$39.52 / share close</div>
+        </div>
+        <div class="ticker-divider" style="height: 44px;"></div>
+        <div>
+          <div class="ticker-label" style="color: #fde68a;">Intraday Peak</div>
+          <div class="kpi-big" style="color: #fbbf24;">+$990B</div>
+          <div class="kpi-sub">+$40.82 / share range</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main 12-Column Analytical Grid -->
+    <div class="main-grid">
+
+      <!-- Left 7 Columns -->
+      <div class="col-left">
+
+        <!-- Section 2: Interactive Stock Trajectory Chart (<canvas>) -->
+        <section class="panel reveal-item">
+          <div class="panel-header">
+            <div>
+              <h2 class="panel-title">
+                <span class="dot" style="background: var(--nv-green);"></span>
+                <span>NVDA Price & Leadership Crisis Trajectory (Nov 12 – Nov 23, 2026)</span>
+              </h2>
+              <p class="panel-subtitle">11-day shareholder whiplash: From sudden resignation to unanimous reinstatement</p>
+            </div>
+            <span class="pill-tag">Fri Close $125.53 → Mon Close $165.05</span>
+          </div>
+
+          <div class="canvas-wrapper" id="canvas-container">
+            <canvas id="stock-canvas"></canvas>
+          </div>
+        </section>
+
+        <!-- Section 3: Historical Single-Day Market Cap Gains Comparison -->
+        <section class="panel reveal-item">
+          <div class="panel-header">
+            <div>
+              <h2 class="panel-title">
+                <span class="dot" style="background: var(--gold);"></span>
+                <span>All-Time Single-Day Market Cap Gains (USD Billions)</span>
+              </h2>
+              <p class="panel-subtitle">Jensen’s return more than doubled the prior all-time corporate record</p>
+            </div>
+            <span class="pill-tag" style="color: #fde68a; border-color: rgba(251, 191, 36, 0.35);">2.12× Prior Record</span>
+          </div>
+
+          <div class="bar-list">
+            <!-- Record 1: Nvidia Nov 23, 2026 -->
+            <div class="bar-item hover-card"
+                 data-title="1. Nvidia (Nov 23, 2026) — Jensen Huang Return"
+                 data-metric="+$952B Close  |  +$990B Intraday Peak"
+                 data-detail="Unprecedented single-session wealth creation (+31.48% close), shattering every corporate record in financial history.">
+              <div class="bar-meta">
+                <div class="bar-name">
+                  <span class="rank-badge rank-1">#1 RECORD</span>
+                  <span>Nvidia (Nov 23, 2026 • Huang Return)</span>
+                </div>
+                <div style="font-family: var(--font-mono); font-weight: 800;">
+                  <span style="color: #a3e635;">+$952B</span>
+                  <span style="color: #fbbf24; font-size: 12px;"> (+$990B peak)</span>
+                </div>
+              </div>
+              <div class="bar-track">
+                <div class="bar-peak-ghost"></div>
+                <div class="bar-fill bar-fill-nv" data-width="96.16%">
+                  <span class="bar-fill-label">+31.48% CLOSE</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Record 2: Microsoft July 30, 2026 -->
+            <div class="bar-item hover-card"
+                 data-title="2. Microsoft (July 30, 2026) — Prior All-Time Record"
+                 data-metric="+$450B Single-Day Gain"
+                 data-detail="Held the global single-day market cap gain record for 116 days until Nvidia more than doubled it on Nov 23, 2026.">
+              <div class="bar-meta">
+                <div class="bar-name" style="font-weight: 600; color: #cbd5e1;">
+                  <span class="rank-badge rank-other">#2</span>
+                  <span>Microsoft (July 30, 2026 • Prior Record)</span>
+                </div>
+                <span style="font-family: var(--font-mono); font-weight: 800; color: #38bdf8;">+$450B</span>
+              </div>
+              <div class="bar-track sm">
+                <div class="bar-fill bar-fill-msft" data-width="45.45%"></div>
+              </div>
+            </div>
+
+            <!-- Record 3: Nvidia Aug 27, 2026 -->
+            <div class="bar-item hover-card"
+                 data-title="3. Nvidia (Aug 27, 2026) — Prior NVDA Personal Best"
+                 data-metric="+$442B Single-Day Gain"
+                 data-detail="Nvidia's previous personal best single-day valuation surge, eclipsed by +$510B during Huang's Nov 23 return.">
+              <div class="bar-meta">
+                <div class="bar-name" style="font-weight: 600; color: #cbd5e1;">
+                  <span class="rank-badge rank-other">#3</span>
+                  <span>Nvidia (Aug 27, 2026 • Prior NVDA Best)</span>
+                </div>
+                <span style="font-family: var(--font-mono); font-weight: 800; color: #34d399;">+$442B</span>
+              </div>
+              <div class="bar-track sm">
+                <div class="bar-fill bar-fill-nv2" data-width="44.65%"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- Right 5 Columns -->
+      <div class="col-right">
+
+        <!-- Macro Index & Chip Sector Shockwave -->
+        <section class="panel reveal-item">
+          <div class="panel-header">
+            <div>
+              <h2 class="panel-title">
+                <span class="dot" style="background: var(--nv-emerald);"></span>
+                <span>Macro Index & Chip Sector Shockwave</span>
+              </h2>
+              <p class="panel-subtitle">Single-stock leadership pulled entire U.S. benchmarks at the open</p>
+            </div>
+          </div>
+
+          <div class="index-grid">
+            <div class="index-card hover-card"
+                 data-title="Invesco QQQ Trust (Nasdaq-100 ETF)"
+                 data-metric="~+8.0% Opening Gap Surge"
+                 data-detail="Recorded its largest opening gap jump since QQQ launched in March 1999, driven by Nvidia's mega-cap index weighting.">
+              <div class="index-top">
+                <span class="index-sym">QQQ</span>
+                <span class="index-chip" style="background: rgba(16, 185, 129, 0.16); color: #6ee7b7;">NASDAQ-100</span>
+              </div>
+              <div class="index-val" style="color: #a3e635;">~+8.0%</div>
+              <div class="index-note">Largest opening jump since <strong style="color:#fff;">1999 launch</strong></div>
+            </div>
+
+            <div class="index-card hover-card"
+                 data-title="iShares Semiconductor ETF (SOXX)"
+                 data-metric="+15.0% Opening Gap Surge"
+                 data-detail="Semiconductor sector ETF gapped up +15% at the opening bell as AI infrastructure sentiment violently repriced.">
+              <div class="index-top">
+                <span class="index-sym">SOXX</span>
+                <span class="index-chip" style="background: rgba(245, 158, 11, 0.16); color: #fde68a;">SEMIS ETF</span>
+              </div>
+              <div class="index-val" style="color: #fbbf24;">+15.0%</div>
+              <div class="index-note">Historic opening gap across <strong style="color:#fff;">chipmakers</strong></div>
+            </div>
+          </div>
+
+          <div class="macro-strip">
+            <span>Single-day wealth created vs. U.S. economy:</span>
+            <span style="font-family: var(--font-mono); font-weight: 800; color: #a3e635;">~$1T Added in 6.5 Hours</span>
+          </div>
+        </section>
+
+        <!-- Section 4: Geographic Revenue Reporting Shift Toggle -->
+        <section class="panel reveal-item" style="flex: 1; display: flex; flex-direction: column; justify-content: space-between;">
+          <div>
+            <div class="panel-header">
+              <div>
+                <h2 class="panel-title">
+                  <span class="dot" style="background: var(--sky);"></span>
+                  <span>NVDA Geographic Revenue Shift</span>
+                </h2>
+                <p class="panel-subtitle">Billing Location vs. Customer HQ Reclassification</p>
+              </div>
+
+              <div class="toggle-group" role="tablist" aria-label="Revenue Reporting Methodology">
+                <button id="tab-hq" type="button" class="toggle-btn active-hq">HQ Basis (FY26–27)</button>
+                <button id="tab-billing" type="button" class="toggle-btn">Billing Hub (FY24)</button>
+              </div>
+            </div>
+
+            <div id="geo-rows" class="geo-rows"></div>
+          </div>
+
+          <div class="insight-box">
+            <strong style="color: #a3e635;">Reporting Shift Insight:</strong> When Nvidia shifted disclosures from customer <em>billing location</em> to <em>end-customer HQ</em> in FY26/FY27 (removing Singapore’s 18–22% invoicing hub breakout), U.S. revenue share surged from <span style="font-family: var(--font-mono); color: #fff;">44.26%</span> (FY24) to <span style="font-family: var(--font-mono); color: #fff;">69.29%</span> (FY26) and <span style="font-family: var(--font-mono); color: #a3e635; font-weight: 800;">78.0%</span> in Q1 FY27.
+          </div>
+        </section>
+
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="card-footer reveal-item">
+      <div>
+        <strong style="color: #cbd5e1;">DATA SOURCES:</strong> NASDAQ Official Tape (Nov 12–23, 2026) • NVIDIA SEC Form 10-K / 10-Q Geographic Disclosures (FY24–Q1 FY27)
+      </div>
+      <div>
+        NVDA Market Cap Gain: <span style="color: #a3e635; font-weight: 800;">+$952B Close</span> / <span style="color: #fbbf24; font-weight: 800;">+$990B Peak</span>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- Floating Tooltip (Strictly pointer-events: none to eliminate flicker) -->
+  <div id="tooltip" role="tooltip">
+    <div id="tt-title" class="tt-title"></div>
+    <div id="tt-metric" class="tt-metric"></div>
+    <div id="tt-detail" class="tt-detail"></div>
+  </div>
+
+  <script>
+    (() => {
+      // =========================================================================
+      // 1. DATA DEFINITIONS
+      // =========================================================================
+      const timelinePoints = [
+        {
+          id: 'nov12',
+          shortDate: 'Nov 12',
+          labelTop: 'Huang Resigns',
+          price: 145.40,
+          xNorm: 0.04,
+          color: '#94a3b8',
+          title: 'Nov 12, 2026 • Shock Resignation',
+          metric: '~$145.40 / share (Pre-exit baseline)',
+          detail: 'Jensen Huang steps down; CFO Colette Kress appointed interim CEO, triggering 8 days of institutional uncertainty.'
+        },
+        {
+          id: 'nov17',
+          shortDate: 'Nov 17',
+          labelTop: 'Board Rejects',
+          price: 133.40,
+          xNorm: 0.25,
+          color: '#f43f5e',
+          title: 'Nov 17, 2026 • Board Defiance',
+          metric: '~$133.40 / share (-8.3% slide)',
+          detail: 'Nvidia Board publicly declares it is "not considering reinstatement," accelerating institutional sell-off pressure.'
+        },
+        {
+          id: 'nov20',
+          shortDate: 'Nov 20 Close',
+          labelTop: '$125.53',
+          price: 125.53,
+          xNorm: 0.45,
+          color: '#f43f5e',
+          title: 'Nov 20, 2026 • Friday Trough Close',
+          metric: '$125.53 / share',
+          detail: 'Final closing price before Monday’s reversal. Nearly $960B in equity value hung in the balance.'
+        },
+        {
+          id: 'nov23_open',
+          shortDate: 'Nov 23 8:55a',
+          labelTop: 'Reinstated',
+          price: 126.20,
+          xNorm: 0.62,
+          color: '#76b900',
+          isReinstatement: true,
+          title: 'Nov 23, 2026 (8:55 AM ET) • Unanimous Return',
+          metric: 'Pre-Market Gap Surge (+30%+)',
+          detail: 'Board reverses course and unanimously reinstates Jensen Huang as CEO ahead of the opening bell.'
+        },
+        {
+          id: 'nov23_peak',
+          shortDate: '9:57 AM Peak',
+          labelTop: '$166.35 (+$990B)',
+          price: 166.35,
+          xNorm: 0.81,
+          color: '#fbbf24',
+          title: 'Nov 23, 2026 (9:57 AM ET) • Intraday Peak',
+          metric: '$166.35 / share (+33.0% | +$990B Cap)',
+          detail: 'Intraday zenith adds $990 Billion in valuation within 27 minutes of market open (+$40.82/sh intraday range).'
+        },
+        {
+          id: 'nov23_close',
+          shortDate: 'Nov 23 Close',
+          labelTop: '$165.05',
+          price: 165.05,
+          xNorm: 0.96,
+          color: '#76b900',
+          title: 'Nov 23, 2026 (4:00 PM ET) • Historic Close',
+          metric: '$165.05 / share (+31.48% | +$952B Cap)',
+          detail: 'Locks in the largest single-day market cap gain in world history (+$952B) and NVDA’s biggest 1-day % gain since May 2003.'
+        }
+      ];
+
+      const geoModes = {
+        hq: [
+          {
+            label: 'United States (Q1 FY27 • End-Customer HQ)',
+            pct: 78.0,
+            gradient: 'linear-gradient(90deg, #76b900, #34d399)',
+            valColor: '#a3e635',
+            detail: '78.0% of Nvidia Q1 FY27 revenue attributed to U.S.-headquartered hyperscalers & enterprises after removing Singapore billing hub breakout.'
+          },
+          {
+            label: 'United States (Full Year FY26 • HQ Basis)',
+            pct: 69.29,
+            gradient: 'linear-gradient(90deg, #10b981, #2dd4bf)',
+            valColor: '#34d399',
+            detail: 'Up +25.03 percentage points from FY24 as direct U.S. hyperscaler capex dominated global AI cluster deployments.'
+          },
+          {
+            label: 'Rest of World (Q1 FY27 • Non-US HQ)',
+            pct: 22.0,
+            gradient: 'linear-gradient(90deg, #475569, #94a3b8)',
+            valColor: '#cbd5e1',
+            detail: 'Taiwan, China, Europe, and sovereign AI deployments combined represent 22% under HQ-based reporting.'
+          }
+        ],
+        billing: [
+          {
+            label: 'United States (FY24 • Billing Location)',
+            pct: 44.26,
+            gradient: 'linear-gradient(90deg, #0284c7, #38bdf8)',
+            valColor: '#38bdf8',
+            detail: 'Under legacy billing-location reporting in FY24, U.S. share appeared artificially lower at 44.26%.'
+          },
+          {
+            label: 'Singapore Hub (FY24–FY25 • Invoicing Hub)',
+            pct: 20.0,
+            gradient: 'linear-gradient(90deg, #d97706, #fbbf24)',
+            valColor: '#fbbf24',
+            detail: 'Singapore accounted for 18%–22% of billed revenue due to centralized APAC procurement/invoicing before shipments reached end-customers.'
+          },
+          {
+            label: 'Taiwan, China & RoW (FY24 • Billing)',
+            pct: 35.74,
+            gradient: 'linear-gradient(90deg, #475569, #94a3b8)',
+            valColor: '#cbd5e1',
+            detail: 'ODM/OEM server assembly hubs in Taiwan and regional distributors accounted for the remaining 35.74% of billed invoices.'
+          }
+        ]
+      };
+
+      // =========================================================================
+      // 2. ANTI-FLICKER TOOLTIP CONTROLLER
+      // =========================================================================
+      const tooltipEl = document.getElementById('tooltip');
+      const ttTitleEl = document.getElementById('tt-title');
+      const ttMetricEl = document.getElementById('tt-metric');
+      const ttDetailEl = document.getElementById('tt-detail');
+      let tooltipVisible = false;
+
+      function showTooltip(data, clientX, clientY) {
+        ttTitleEl.textContent = data.title;
+        ttMetricEl.textContent = data.metric;
+        ttDetailEl.textContent = data.detail;
+
+        if (!tooltipVisible) {
+          tooltipEl.classList.add('visible');
+          tooltipVisible = true;
+        }
+        moveTooltip(clientX, clientY);
+      }
+
+      function moveTooltip(clientX, clientY) {
+        if (!tooltipVisible) return;
+        const offsetX = 16;
+        const offsetY = -16;
+        const rect = tooltipEl.getBoundingClientRect();
+        const vw = window.innerWidth;
+        const vh = window.innerHeight;
+
+        let x = clientX + offsetX;
+        let y = clientY - rect.height + offsetY;
+
+        // Flip horizontally if overflowing right edge
+        if (x + rect.width > vw - 12) {
+          x = clientX - rect.width - offsetX;
+        }
+        // Flip below cursor if overflowing top edge
+        if (y < 12) {
+          y = clientY + 20;
+        }
+        // Clamp bottom edge
+        if (y + rect.height > vh - 12) {
+          y = vh - rect.height - 12;
+        }
+
+        tooltipEl.style.transform = `translate3d(${Math.max(10, x)}px, ${Math.max(10, y)}px, 0)`;
+      }
+
+      function hideTooltip() {
+        if (tooltipVisible) {
+          tooltipEl.classList.remove('visible');
+          tooltipVisible = false;
+        }
+      }
+
+      function bindStaticHoverCards(elements) {
+        elements.forEach(el => {
+          el.addEventListener('mouseenter', (e) => {
+            showTooltip({
+              title: el.dataset.title || '',
+              metric: el.dataset.metric || '',
+              detail: el.dataset.detail || ''
+            }, e.clientX, e.clientY);
+          });
+          el.addEventListener('mousemove', (e) => {
+            moveTooltip(e.clientX, e.clientY);
+          });
+          el.addEventListener('mouseleave', hideTooltip);
+        });
+      }
+
+      bindStaticHoverCards(document.querySelectorAll('.hover-card'));
+
+      // =========================================================================
+      // 3. HIGH-DPI INTERACTIVE STOCK TRAJECTORY CANVAS (ZERO-BLINK STATE ENGINE)
+      // =========================================================================
+      const canvas = document.getElementById('stock-canvas');
+      const ctx = canvas.getContext('2d');
+      const canvasContainer = document.getElementById('canvas-container');
+
+      let canvasWidth = 0;
+      let canvasHeight = 0;
+      let computedNodes = [];
+      let lastHoveredIdx = -1;
+      let lineDrawProgress = 1;
+      let introAnimFrame = null;
+      let hoverRafPending = false;
+      let latestPointer = { x: 0, y: 0, clientX: 0, clientY: 0 };
+
+      const padding = { top: 34, right: 34, bottom: 34, left: 54 };
+      const minPrice = 120;
+      const maxPrice = 172;
+
+      function resizeCanvas() {
+        const rect = canvasContainer.getBoundingClientRect();
+        const dpr = Math.min(window.devicePixelRatio || 1, 2.5);
+        canvasWidth = rect.width;
+        canvasHeight = rect.height;
+
+        canvas.width = Math.round(canvasWidth * dpr);
+        canvas.height = Math.round(canvasHeight * dpr);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+        const plotW = canvasWidth - padding.left - padding.right;
+        const plotH = canvasHeight - padding.top - padding.bottom;
+
+        computedNodes = timelinePoints.map(pt => {
+          const x = padding.left + pt.xNorm * plotW;
+          const yNorm = (pt.price - minPrice) / (maxPrice - minPrice);
+          const y = padding.top + plotH - yNorm * plotH;
+          return { ...pt, x, y };
+        });
+
+        drawStockChart();
+      }
+
+      function drawStockChart() {
+        if (!canvasWidth || !canvasHeight || computedNodes.length === 0) return;
+
+        ctx.clearRect(0, 0, canvasWidth, canvasHeight);
+
+        const plotW = canvasWidth - padding.left - padding.right;
+        const plotH = canvasHeight - padding.top - padding.bottom;
+
+        // Horizontal Y-Axis Gridlines & Labels
+        const yTicks = [170, 155, 140, 125];
+        ctx.font = '600 10.5px "JetBrains Mono", monospace';
+        ctx.textAlign = 'right';
+        ctx.textBaseline = 'middle';
+
+        yTicks.forEach(val => {
+          const yNorm = (val - minPrice) / (maxPrice - minPrice);
+          const y = padding.top + plotH - yNorm * plotH;
+
+          ctx.strokeStyle = 'rgba(30, 41, 59, 0.85)';
+          ctx.lineWidth = 1;
+          ctx.setLineDash([4, 4]);
+          ctx.beginPath();
+          ctx.moveTo(padding.left, y);
+          ctx.lineTo(canvasWidth - padding.right, y);
+          ctx.stroke();
+
+          ctx.fillStyle = '#64748b';
+          ctx.fillText(`$${val}`, padding.left - 10, y);
+        });
+        ctx.setLineDash([]);
+
+        // Vertical Marker for Nov 23 8:55 AM Reinstatement
+        const reinstateNode = computedNodes.find(n => n.isReinstatement);
+        if (reinstateNode) {
+          ctx.save();
+          ctx.strokeStyle = 'rgba(118, 185, 0, 0.42)';
+          ctx.lineWidth = 1.25;
+          ctx.setLineDash([4, 3]);
+          ctx.beginPath();
+          ctx.moveTo(reinstateNode.x, 22);
+          ctx.lineTo(reinstateNode.x, canvasHeight - padding.bottom);
+          ctx.stroke();
+          ctx.setLineDash([]);
+
+          // Pill badge at top of reinstatement line
+          const badgeText = '8:55 AM REINSTATEMENT';
+          ctx.font = '800 9px "JetBrains Mono", monospace';
+          const textW = ctx.measureText(badgeText).width;
+          const boxW = textW + 14;
+          const boxH = 16;
+          const boxX = Math.min(Math.max(reinstateNode.x - boxW / 2, padding.left), canvasWidth - padding.right - boxW);
+
+          ctx.fillStyle = '#112614';
+          ctx.strokeStyle = 'rgba(118, 185, 0, 0.65)';
+          ctx.lineWidth = 1;
+          roundRect(ctx, boxX, 6, boxW, boxH, 4);
+          ctx.fill();
+          ctx.stroke();
+
+          ctx.fillStyle = '#a3e635';
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'middle';
+          ctx.fillText(badgeText, boxX + boxW / 2, 14.5);
+          ctx.restore();
+        }
+
+        // Compute visible polyline based on intro animation progress
+        const totalSegments = computedNodes.length - 1;
+        const scaledProgress = Math.max(0, Math.min(1, lineDrawProgress)) * totalSegments;
+        const fullSegs = Math.floor(scaledProgress);
+        const partialT = scaledProgress - fullSegs;
+
+        const visiblePts = [];
+        for (let i = 0; i <= fullSegs && i < computedNodes.length; i++) {
+          visiblePts.push({ x: computedNodes[i].x, y: computedNodes[i].y });
+        }
+        if (fullSegs < totalSegments && partialT > 0) {
+          const p0 = computedNodes[fullSegs];
+          const p1 = computedNodes[fullSegs + 1];
+          visiblePts.push({
+            x: p0.x + (p1.x - p0.x) * partialT,
+            y: p0.y + (p1.y - p0.y) * partialT
+          });
+        }
+
+        if (visiblePts.length >= 2) {
+          // Area Gradient Fill
+          const areaGrad = ctx.createLinearGradient(0, padding.top, 0, canvasHeight - padding.bottom);
+          areaGrad.addColorStop(0, 'rgba(118, 185, 0, 0.32)');
+          areaGrad.addColorStop(0.75, 'rgba(16, 185, 129, 0.06)');
+          areaGrad.addColorStop(1, 'rgba(6, 10, 18, 0.0)');
+
+          ctx.beginPath();
+          ctx.moveTo(visiblePts[0].x, visiblePts[0].y);
+          for (let i = 1; i < visiblePts.length; i++) {
+            ctx.lineTo(visiblePts[i].x, visiblePts[i].y);
+          }
+          ctx.lineTo(visiblePts[visiblePts.length - 1].x, canvasHeight - padding.bottom);
+          ctx.lineTo(visiblePts[0].x, canvasHeight - padding.bottom);
+          ctx.closePath();
+          ctx.fillStyle = areaGrad;
+          ctx.fill();
+
+          // Trajectory Stroke
+          const strokeGrad = ctx.createLinearGradient(padding.left, 0, canvasWidth - padding.right, 0);
+          strokeGrad.addColorStop(0, '#94a3b8');
+          strokeGrad.addColorStop(0.45, '#f43f5e');
+          strokeGrad.addColorStop(0.65, '#76b900');
+          strokeGrad.addColorStop(1, '#fbbf24');
+
+          ctx.strokeStyle = strokeGrad;
+          ctx.lineWidth = 3.2;
+          ctx.lineJoin = 'round';
+          ctx.lineCap = 'round';
+          ctx.beginPath();
+          ctx.moveTo(visiblePts[0].x, visiblePts[0].y);
+          for (let i = 1; i < visiblePts.length; i++) {
+            ctx.lineTo(visiblePts[i].x, visiblePts[i].y);
+          }
+          ctx.stroke();
+        }
+
+        // Draw Nodes, X-Axis Dates, and Callout Labels
+        computedNodes.forEach((node, idx) => {
+          const isHovered = idx === lastHoveredIdx;
+
+          // Vertical hover guide line for active node
+          if (isHovered) {
+            ctx.save();
+            ctx.strokeStyle = 'rgba(255, 255, 255, 0.22)';
+            ctx.lineWidth = 1;
+            ctx.setLineDash([3, 3]);
+            ctx.beginPath();
+            ctx.moveTo(node.x, padding.top);
+            ctx.lineTo(node.x, canvasHeight - padding.bottom);
+            ctx.stroke();
+            ctx.restore();
+          }
+
+          // X-axis date label
+          ctx.font = isHovered ? '800 10.5px "JetBrains Mono", monospace' : '600 10px "JetBrains Mono", monospace';
+          ctx.fillStyle = isHovered ? '#ffffff' : (node.isReinstatement ? '#a3e635' : '#94a3b8');
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'top';
+          ctx.fillText(node.shortDate, node.x, canvasHeight - padding.bottom + 10);
+
+          // Node outer halo when hovered
+          if (isHovered) {
+            ctx.beginPath();
+            ctx.arc(node.x, node.y, 13, 0, Math.PI * 2);
+            ctx.fillStyle = 'rgba(118, 185, 0, 0.24)';
+            ctx.fill();
+          }
+
+          // Node circle
+          ctx.beginPath();
+          ctx.arc(node.x, node.y, isHovered ? 7.5 : 5.8, 0, Math.PI * 2);
+          ctx.fillStyle = isHovered ? node.color : '#090e1a';
+          ctx.fill();
+          ctx.lineWidth = 2.5;
+          ctx.strokeStyle = isHovered ? '#ffffff' : node.color;
+          ctx.stroke();
+
+          // Top price/event callout
+          ctx.font = '700 10px "JetBrains Mono", monospace';
+          ctx.fillStyle = idx === 4 ? '#fbbf24' : (idx === 5 ? '#a3e635' : (idx === 2 ? '#fda4af' : '#cbd5e1'));
+          ctx.textAlign = 'center';
+          ctx.textBaseline = 'bottom';
+          const labelY = node.y - (isHovered ? 13 : 10);
+          ctx.fillText(node.labelTop, node.x, Math.max(24, labelY));
+        });
+      }
+
+      function roundRect(context, x, y, w, h, r) {
+        context.beginPath();
+        context.moveTo(x + r, y);
+        context.arcTo(x + w, y, x + w, y + h, r);
+        context.arcTo(x + w, y + h, x, y + h, r);
+        context.arcTo(x, y + h, x, y, r);
+        context.arcTo(x, y, x + w, y, r);
+        context.closePath();
+      }
+
+      // Hit-testing with hysteresis so adjacent tight points never jitter
+      function evaluateCanvasHover() {
+        hoverRafPending = false;
+        const { x, y, clientX, clientY } = latestPointer;
+
+        if (!computedNodes.length) return;
+
+        // Generous horizontal column hit zone + vertical proximity check
+        let bestIdx = -1;
+        let bestDist = Infinity;
+
+        for (let i = 0; i < computedNodes.length; i++) {
+          const dx = Math.abs(x - computedNodes[i].x);
+          const dy = Math.abs(y - computedNodes[i].y);
+          // Weighted distance: prioritize horizontal X alignment across the entire chart column
+          const weightedDist = Math.hypot(dx, dy * 0.35);
+
+          // Apply 8px hysteresis bonus to the currently active node to eliminate 1px boundary jitter
+          const effectiveDist = (i === lastHoveredIdx) ? weightedDist - 8 : weightedDist;
+
+          if (dx <= 58 && effectiveDist < bestDist) {
+            bestDist = effectiveDist;
+            bestIdx = i;
+          }
+        }
+
+        if (bestIdx !== lastHoveredIdx) {
+          lastHoveredIdx = bestIdx;
+          drawStockChart();
+
+          if (bestIdx !== -1) {
+            showTooltip(computedNodes[bestIdx], clientX, clientY);
+          } else {
+            hideTooltip();
+          }
+        } else if (bestIdx !== -1) {
+          // Only update tooltip screen coordinates; zero canvas redraw needed
+          moveTooltip(clientX, clientY);
+        }
+      }
+
+      canvas.addEventListener('mousemove', (e) => {
+        const rect = canvas.getBoundingClientRect();
+        latestPointer = {
+          x: e.clientX - rect.left,
+          y: e.clientY - rect.top,
+          clientX: e.clientX,
+          clientY: e.clientY
+        };
+        if (!hoverRafPending) {
+          hoverRafPending = true;
+          requestAnimationFrame(evaluateCanvasHover);
+        }
+      });
+
+      canvas.addEventListener('mouseleave', () => {
+        if (lastHoveredIdx !== -1) {
+          lastHoveredIdx = -1;
+          drawStockChart();
+        }
+        hideTooltip();
+      });
+
+      // Touch tap support for mobile users
+      canvas.addEventListener('touchstart', (e) => {
+        if (!e.touches.length) return;
+        const t = e.touches[0];
+        const rect = canvas.getBoundingClientRect();
+        latestPointer = {
+          x: t.clientX - rect.left,
+          y: t.clientY - rect.top,
+          clientX: t.clientX,
+          clientY: t.clientY
+        };
+        evaluateCanvasHover();
+      }, { passive: true });
+
+      // =========================================================================
+      // 4. GEOGRAPHIC REVENUE TOGGLE CONTROLLER
+      // =========================================================================
+      const geoRowsContainer = document.getElementById('geo-rows');
+      const tabHq = document.getElementById('tab-hq');
+      const tabBilling = document.getElementById('tab-billing');
+
+      function renderGeoMode(mode) {
+        const items = geoModes[mode];
+        geoRowsContainer.innerHTML = items.map(item => `
+          <div class="geo-row hover-card"
+               data-title="${item.label}"
+               data-metric="${item.pct.toFixed(2).replace(/\.00$/, '.0')}% Revenue Share"
+               data-detail="${item.detail}">
+            <div class="geo-row-top">
+              <span style="color: #e2e8f0; font-weight: 600;">${item.label}</span>
+              <span style="font-family: var(--font-mono); font-weight: 800; color: ${item.valColor};">${item.pct}%</span>
+            </div>
+            <div class="geo-track">
+              <div class="geo-fill" data-width="${item.pct}%" style="background: ${item.gradient};"></div>
+            </div>
+          </div>
+        `).join('');
+
+        requestAnimationFrame(() => {
+          geoRowsContainer.querySelectorAll('.geo-fill').forEach(bar => {
+            bar.style.width = bar.dataset.width;
+          });
+          bindStaticHoverCards(geoRowsContainer.querySelectorAll('.hover-card'));
+        });
+      }
+
+      tabHq.addEventListener('click', () => {
+        tabHq.className = 'toggle-btn active-hq';
+        tabBilling.className = 'toggle-btn';
+        renderGeoMode('hq');
+      });
+
+      tabBilling.addEventListener('click', () => {
+        tabBilling.className = 'toggle-btn active-billing';
+        tabHq.className = 'toggle-btn';
+        renderGeoMode('billing');
+      });
+
+      // =========================================================================
+      // 5. ENTRANCE & REPLAY INTRO ANIMATION
+      // =========================================================================
+      function playIntroSequence() {
+        const reveals = document.querySelectorAll('.reveal-item');
+        reveals.forEach(el => el.classList.remove('is-visible'));
+
+        document.querySelectorAll('.bar-fill').forEach(bar => {
+          bar.style.width = '0%';
+        });
+
+        if (introAnimFrame) cancelAnimationFrame(introAnimFrame);
+        lineDrawProgress = 0;
+        drawStockChart();
+
+        reveals.forEach((el, idx) => {
+          setTimeout(() => {
+            el.classList.add('is-visible');
+          }, idx * 75);
+        });
+
+        setTimeout(() => {
+          document.querySelectorAll('.bar-fill').forEach(bar => {
+            bar.style.width = bar.dataset.width;
+          });
+        }, 220);
+
+        const startTime = performance.now();
+        const duration = 1100;
+
+        function animateLine(now) {
+          const t = Math.min(1, (now - startTime) / duration);
+          // Cubic ease-out
+          lineDrawProgress = 1 - Math.pow(1 - t, 3);
+          drawStockChart();
+          if (t < 1) {
+            introAnimFrame = requestAnimationFrame(animateLine);
+          }
+        }
+        introAnimFrame = requestAnimationFrame(animateLine);
+      }
+
+      document.getElementById('btn-replay').addEventListener('click', playIntroSequence);
+
+      // =========================================================================
+      // 6. SCREENSHOT MODE & HIGH-DPI 2X RETINA PNG EXPORT
+      // =========================================================================
+      const toastEl = document.getElementById('toast-banner');
+      let toastTimer = null;
+
+      function showToast(msg) {
+        toastEl.textContent = msg;
+        toastEl.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toastEl.classList.remove('show');
+        }, 3200);
+      }
+
+      function toggleScreenshotMode(enable) {
+        if (enable) {
+          hideTooltip();
+          document.body.classList.add('screenshot-active');
+          resizeCanvas();
+          showToast('Screenshot Mode Active — Clean 16:9 card ready for X capture (Press Esc to exit)');
+        } else {
+          document.body.classList.remove('screenshot-active');
+          resizeCanvas();
+        }
+      }
+
+      document.getElementById('btn-screenshot').addEventListener('click', () => toggleScreenshotMode(true));
+      document.getElementById('btn-exit-screenshot').addEventListener('click', () => toggleScreenshotMode(false));
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && document.body.classList.contains('screenshot-active')) {
+          toggleScreenshotMode(false);
+        }
+      });
+
+      // Pure Vanilla SVG-ForeignObject + Canvas 2x Retina Exporter (Zero external CDN dependency)
+      document.getElementById('btn-export-png').addEventListener('click', async () => {
+        hideTooltip();
+        showToast('Rendering 2× Retina X-Shareable PNG...');
+
+        try {
+          const card = document.getElementById('capture-card');
+          const rect = card.getBoundingClientRect();
+          const scale = 2;
+          const outW = Math.round(rect.width * scale);
+          const outH = Math.round(rect.height * scale);
+
+          // Clone card and convert live <canvas> into an <img> dataURL so foreignObject captures it cleanly
+          const clone = card.cloneNode(true);
+          clone.style.margin = '0';
+          clone.style.maxWidth = 'none';
+          clone.style.width = `${rect.width}px`;
+          clone.style.height = `${rect.height}px`;
+
+          const liveCanvas = document.getElementById('stock-canvas');
+          const clonedCanvas = clone.querySelector('#stock-canvas');
+          if (liveCanvas && clonedCanvas) {
+            const img = document.createElement('img');
+            img.src = liveCanvas.toDataURL('image/png');
+            img.style.width = '100%';
+            img.style.height = '100%';
+            img.style.display = 'block';
+            clonedCanvas.parentNode.replaceChild(img, clonedCanvas);
+          }
+
+          // Collect all inline <style> rules
+          const styles = Array.from(document.querySelectorAll('style')).map(s => s.innerHTML).join('\n');
+
+          const xhtml = `
+            <svg xmlns="http://www.w3.org/2000/svg" width="${outW}" height="${outH}">
+              <foreignObject width="100%" height="100%" transform="scale(${scale})">
+                <div xmlns="http://www.w3.org/1999/xhtml" style="background:#05080f; width:${rect.width}px; height:${rect.height}px; font-family:Inter, -apple-system, BlinkMacSystemFont, sans-serif; color:#f8fafc;">
+                  <style>${styles}</style>
+                  ${clone.outerHTML}
+                </div>
+              </foreignObject>
+            </svg>
+          `;
+
+          const svgBlob = new Blob([xhtml], { type: 'image/svg+xml;charset=utf-8' });
+          const url = URL.createObjectURL(svgBlob);
+          const imgObj = new Image();
+
+          imgObj.onload = () => {
+            const exportCanvas = document.createElement('canvas');
+            exportCanvas.width = outW;
+            exportCanvas.height = outH;
+            const eCtx = exportCanvas.getContext('2d');
+            eCtx.fillStyle = '#05080f';
+            eCtx.fillRect(0, 0, outW, outH);
+            eCtx.drawImage(imgObj, 0, 0);
+            URL.revokeObjectURL(url);
+
+            exportCanvas.toBlob((pngBlob) => {
+              if (!pngBlob) {
+                showToast('Tip: Use Screenshot Mode + OS capture for instant lossless PNG.');
+                return;
+              }
+              const dlUrl = URL.createObjectURL(pngBlob);
+              const link = document.createElement('a');
+              link.download = 'NVDA-Jensen-Huang-Return-952B-Record.png';
+              link.href = dlUrl;
+              link.click();
+              setTimeout(() => URL.revokeObjectURL(dlUrl), 1500);
+              showToast('Saved NVDA-Jensen-Huang-Return-952B-Record.png (2× Retina)');
+            }, 'image/png');
+          };
+
+          imgObj.onerror = () => {
+            URL.revokeObjectURL(url);
+            showToast('Use Screenshot Mode + OS screen capture for instant lossless image.');
+          };
+
+          imgObj.src = url;
+        } catch (err) {
+          console.error(err);
+          showToast('Use Screenshot Mode + OS screen capture for instant lossless image.');
+        }
+      });
+
+      // =========================================================================
+      // 7. INITIALIZATION
+      // =========================================================================
+      window.addEventListener('resize', resizeCanvas);
+      renderGeoMode('hq');
+      resizeCanvas();
+      playIntroSequence();
+    })();
+  </script>
+</body>
+</html>
