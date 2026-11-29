@@ -3,69 +3,79 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Iggy // Interactive Data Visualizations & Market Telemetry Hub</title>
+  <title>STUPEO // Interactive Visualizations &amp; Market Telemetry Hub</title>
 
-  <!-- Open Graph & X/Twitter Social Meta Tags -->
+  <!-- Open Graph & X / Twitter Card Meta Tags -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Interactive Data Visualizations & Market Telemetry" />
-  <meta property="og:description" content="Explore interactive charts, market shockwave analyses, AI economics visualizations, and single-file web apps." />
-  <meta property="og:image" content="https://placehold.co/1200x630/070b12/10b981?text=Interactive+Data+Visualizations+%26+Telemetry" />
+  <meta property="og:title" content="STUPEO // Interactive Visualizations &amp; Market Telemetry Hub" />
+  <meta property="og:description" content="Auto-indexed repository hub for interactive market visualizations, semiconductor shockwave analyses, and single-file HTML pieces." />
+  <meta property="og:image" content="https://placehold.co/1200x630/000000/FF4F00?text=STUPEO+%2F%2F+VISUALIZATIONS+HUB" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Interactive Data Visualizations & Market Telemetry" />
-  <meta name="twitter:description" content="Explore interactive charts, market shockwave analyses, and single-file web apps." />
-  <meta name="twitter:image" content="https://placehold.co/1200x630/070b12/10b981?text=Interactive+Data+Visualizations+%26+Telemetry" />
+  <meta name="twitter:title" content="STUPEO // Interactive Visualizations &amp; Market Telemetry Hub" />
+  <meta name="twitter:description" content="Auto-indexed repository hub for interactive market visualizations and single-file HTML pieces." />
+  <meta name="twitter:image" content="https://placehold.co/1200x630/000000/FF4F00?text=STUPEO+%2F%2F+VISUALIZATIONS+HUB" />
 
-  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <!-- Google Fonts: Bebas Neue, Fraunces, IBM Plex Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700;800&display=swap" rel="stylesheet" />
-
-  <!-- GSAP CDN for subtle entrance choreography (with graceful CSS fallback) -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,800;1,9..144,500&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <style>
+    /* =========================================================================
+       DESIGN TOKENS: VOID BLACK & INTERNATIONAL ORANGE EDITORIAL THEME
+       ========================================================================= */
     :root {
-      --bg-void: #05080f;
-      --bg-surface: #0b111e;
-      --bg-card: rgba(14, 21, 36, 0.76);
-      --bg-card-hover: rgba(19, 29, 49, 0.92);
-      --bg-inset: rgba(6, 10, 18, 0.88);
-      --border-subtle: rgba(148, 163, 184, 0.14);
-      --border-focus: rgba(16, 185, 129, 0.45);
-      --emerald: #10b981;
-      --nv-lime: #76b900;
-      --cyan: #38bdf8;
-      --gold: #fbbf24;
-      --text-main: #f8fafc;
-      --text-muted: #94a3b8;
-      --text-dim: #64748b;
-      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      --font-mono: 'JetBrains Mono', monospace;
+      --bg-void: #000000;
+      --bg-surface: #09090b;
+      --bg-card: rgba(9, 9, 11, 0.8);
+      --bg-card-hover: rgba(18, 18, 22, 0.95);
+      --bg-code: #050507;
+      --orange: #FF4F00;
+      --orange-bright: #ff6924;
+      --orange-tint: rgba(255, 79, 0, 0.16);
+      --border-subtle: rgba(255, 255, 255, 0.12);
+      --border-orange: rgba(255, 79, 0, 0.5);
+      --text-primary: #ffffff;
+      --text-secondary: #e4e4e7;
+      --text-muted: #a1a1aa;
+      --text-dim: #71717a;
+      --font-display: 'Bebas Neue', Impact, sans-serif;
+      --font-editorial: 'Fraunces', Georgia, serif;
+      --font-mono: 'IBM Plex Mono', monospace;
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
     }
 
-    * {
+    *,
+    *::before,
+    *::after {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
     }
 
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
       min-height: 100vh;
-      font-family: var(--font-sans);
-      color: var(--text-main);
-      background:
-        radial-gradient(circle at 12% 6%, rgba(118, 185, 0, 0.11) 0%, transparent 38%),
-        radial-gradient(circle at 88% 12%, rgba(56, 189, 248, 0.09) 0%, transparent 40%),
-        radial-gradient(circle at 50% 96%, rgba(16, 185, 129, 0.07) 0%, transparent 46%),
-        var(--bg-void);
-      line-height: 1.5;
+      background-color: var(--bg-void);
+      background-image:
+        radial-gradient(circle at 12% 8%, rgba(255, 79, 0, 0.14) 0%, transparent 40%),
+        radial-gradient(circle at 88% 16%, rgba(255, 79, 0, 0.08) 0%, transparent 38%),
+        linear-gradient(180deg, rgba(9, 9, 11, 0.65) 0%, rgba(0, 0, 0, 0.98) 100%);
+      color: var(--text-primary);
+      font-family: var(--font-editorial);
+      line-height: 1.55;
       overflow-x: hidden;
       padding: 28px 18px 64px;
     }
 
     .container {
       width: 100%;
-      max-width: 1280px;
+      max-width: 1240px;
       margin: 0 auto;
     }
 
@@ -73,24 +83,14 @@
        TOP EDITORIAL HEADER
        ========================================================================= */
     .hero-header {
-      background: linear-gradient(160deg, rgba(14, 22, 38, 0.9) 0%, rgba(8, 13, 24, 0.95) 100%);
+      background: var(--bg-card);
       border: 1px solid var(--border-subtle);
-      border-radius: 24px;
+      border-top: 3px solid var(--orange);
+      border-radius: var(--radius-lg);
       padding: 28px 30px;
-      box-shadow: 0 24px 64px -16px rgba(0, 0, 0, 0.85);
-      position: relative;
-      overflow: hidden;
-    }
-
-    .hero-header::before {
-      content: "";
-      position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      height: 2px;
-      background: linear-gradient(90deg, var(--nv-lime), var(--emerald), var(--cyan));
-      opacity: 0.85;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.88);
     }
 
     .hero-top-row {
@@ -101,55 +101,60 @@
       gap: 20px;
     }
 
-    .brand-eyebrow {
-      display: inline-flex;
+    .kicker-line {
+      display: flex;
+      flex-wrap: wrap;
       align-items: center;
-      gap: 8px;
-      padding: 4px 11px;
-      border-radius: 999px;
-      background: rgba(16, 185, 129, 0.12);
-      border: 1px solid rgba(16, 185, 129, 0.34);
+      gap: 10px;
+      margin-bottom: 10px;
       font-family: var(--font-mono);
-      font-size: 11px;
-      font-weight: 700;
+      font-size: 11.5px;
       letter-spacing: 0.06em;
-      color: #6ee7b7;
-      margin-bottom: 12px;
+      text-transform: uppercase;
     }
 
-    .live-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--nv-lime);
-      box-shadow: 0 0 8px var(--nv-lime);
-      animation: pulse 2.2s infinite;
+    .kicker-pill {
+      padding: 3px 9px;
+      border-radius: var(--radius-sm);
+      background: var(--orange-tint);
+      border: 1px solid var(--border-orange);
+      color: var(--orange);
+      font-weight: 700;
     }
 
-    @keyframes pulse {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.4; transform: scale(0.85); }
+    .kicker-repo {
+      color: var(--text-muted);
     }
 
     .hero-title {
-      font-size: clamp(24px, 3vw, 36px);
-      font-weight: 900;
-      letter-spacing: -0.025em;
-      line-height: 1.15;
-      color: #ffffff;
+      font-family: var(--font-display);
+      font-size: clamp(42px, 6vw, 68px);
+      line-height: 0.95;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      color: var(--text-primary);
     }
 
     .hero-title span {
-      background: linear-gradient(95deg, #a3e635 0%, #34d399 48%, #38bdf8 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
+      color: var(--orange);
     }
 
     .hero-subtitle {
-      margin-top: 8px;
-      font-size: 14.5px;
-      color: var(--text-muted);
-      max-width: 660px;
+      margin-top: 12px;
+      max-width: 680px;
+      font-family: var(--font-editorial);
+      font-size: 15.5px;
+      font-weight: 500;
+      color: var(--text-secondary);
+    }
+
+    .hero-subtitle code {
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      color: var(--orange);
+      background: rgba(255, 79, 0, 0.12);
+      padding: 1px 6px;
+      border-radius: 5px;
     }
 
     .hero-actions {
@@ -159,56 +164,154 @@
       gap: 10px;
     }
 
-    .source-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      padding: 8px 13px;
-      border-radius: 12px;
-      background: var(--bg-inset);
-      border: 1px solid rgba(51, 65, 85, 0.75);
-      font-family: var(--font-mono);
-      font-size: 11.5px;
-      color: var(--text-muted);
-    }
-
-    .source-badge strong {
-      color: #a3e635;
-    }
-
-    .btn-outline {
+    .status-pill {
       display: inline-flex;
       align-items: center;
       gap: 8px;
       padding: 9px 14px;
-      border-radius: 12px;
-      background: rgba(15, 23, 42, 0.9);
-      border: 1px solid rgba(148, 163, 184, 0.25);
-      color: var(--text-main);
-      font-family: var(--font-sans);
-      font-size: 12.5px;
+      border-radius: var(--radius-md);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-orange);
+      font-family: var(--font-mono);
+      font-size: 12px;
       font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--orange);
+      box-shadow: 0 0 10px var(--orange);
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.85); }
+    }
+
+    .btn-action {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 15px;
+      border-radius: var(--radius-md);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 600;
       cursor: pointer;
       transition: border-color 0.15s ease, background 0.15s ease, transform 0.15s ease;
     }
 
-    .btn-outline:hover {
-      background: rgba(30, 41, 59, 0.95);
-      border-color: var(--border-focus);
+    .btn-action:hover {
+      border-color: var(--orange);
+      background: #141418;
       transform: translateY(-1px);
     }
 
     /* =========================================================================
-       CONTROLS BAR: SEARCH, CATEGORY PILLS, VIEW TOGGLE
+       COLLAPSIBLE SETUP & BUILD COMMAND PANEL
        ========================================================================= */
-    .controls-section {
-      margin-top: 20px;
+    .setup-panel {
+      margin-top: 18px;
+      display: none;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-orange);
+      border-radius: var(--radius-lg);
+      padding: 22px 24px;
+    }
+
+    .setup-panel.open {
+      display: block;
+    }
+
+    .setup-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .setup-title {
+      font-family: var(--font-display);
+      font-size: 28px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .setup-desc {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .setup-desc code {
+      color: var(--orange);
+    }
+
+    .setup-grid {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .setup-col-left {
+      grid-column: span 7;
+    }
+
+    .setup-col-right {
+      grid-column: span 5;
+    }
+
+    @media (max-width: 900px) {
+      .setup-col-left,
+      .setup-col-right {
+        grid-column: span 12;
+      }
+    }
+
+    .code-caption {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+    }
+
+    .code-surface {
+      background: var(--bg-code);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: var(--radius-md);
+      padding: 14px;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      line-height: 1.55;
+      color: var(--orange-bright);
+      white-space: pre-wrap;
+      word-break: break-word;
+      max-height: 185px;
+      overflow-y: auto;
+    }
+
+    /* =========================================================================
+       SEARCH, VIEW SWITCHER & CATEGORY PILLS
+       ========================================================================= */
+    .controls-wrap {
+      margin-top: 22px;
       display: flex;
       flex-direction: column;
       gap: 14px;
     }
 
-    .search-and-view {
+    .toolbar {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
@@ -219,7 +322,7 @@
     .search-box {
       position: relative;
       flex: 1;
-      min-width: 260px;
+      min-width: 250px;
       max-width: 540px;
     }
 
@@ -235,12 +338,12 @@
     .search-input {
       width: 100%;
       padding: 11px 44px 11px 40px;
-      border-radius: 14px;
+      border-radius: var(--radius-md);
       background: var(--bg-surface);
       border: 1px solid var(--border-subtle);
-      color: var(--text-main);
-      font-family: var(--font-sans);
-      font-size: 14px;
+      color: var(--text-primary);
+      font-family: var(--font-mono);
+      font-size: 12.5px;
       outline: none;
       transition: border-color 0.15s ease, box-shadow 0.15s ease;
     }
@@ -250,32 +353,32 @@
     }
 
     .search-input:focus {
-      border-color: var(--emerald);
-      box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.14);
+      border-color: var(--orange);
+      box-shadow: 0 0 0 3px rgba(255, 79, 0, 0.16);
     }
 
-    .kbd-shortcut {
+    .search-kbd {
       position: absolute;
       right: 12px;
       top: 50%;
       transform: translateY(-50%);
       padding: 2px 7px;
       border-radius: 6px;
-      background: rgba(30, 41, 59, 0.9);
-      border: 1px solid rgba(71, 85, 105, 0.7);
+      background: #141418;
+      border: 1px solid var(--border-subtle);
       font-family: var(--font-mono);
       font-size: 11px;
       color: var(--text-muted);
       pointer-events: none;
     }
 
-    .right-controls {
+    .toolbar-right {
       display: flex;
       align-items: center;
       gap: 12px;
     }
 
-    .result-counter {
+    .piece-count {
       font-family: var(--font-mono);
       font-size: 12px;
       color: var(--text-muted);
@@ -285,17 +388,17 @@
       display: inline-flex;
       background: var(--bg-surface);
       border: 1px solid var(--border-subtle);
-      border-radius: 12px;
+      border-radius: var(--radius-md);
       padding: 3px;
-      gap: 2px;
+      gap: 3px;
     }
 
-    .view-btn {
+    .view-tab {
       display: inline-flex;
       align-items: center;
       gap: 6px;
       padding: 7px 12px;
-      border-radius: 9px;
+      border-radius: var(--radius-sm);
       border: none;
       background: transparent;
       color: var(--text-muted);
@@ -306,20 +409,19 @@
       transition: background 0.15s ease, color 0.15s ease;
     }
 
-    .view-btn.active {
-      background: linear-gradient(95deg, var(--nv-lime), var(--emerald));
-      color: #041008;
+    .view-tab.active {
+      background: var(--orange);
+      color: #000000;
     }
 
-    /* Category Filter Pills */
-    .filter-bar {
+    .pills-bar {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       gap: 8px;
     }
 
-    .pill-btn {
+    .cat-pill {
       display: inline-flex;
       align-items: center;
       gap: 7px;
@@ -327,31 +429,30 @@
       border-radius: 999px;
       background: var(--bg-surface);
       border: 1px solid var(--border-subtle);
-      color: var(--text-muted);
+      color: var(--text-secondary);
       font-family: var(--font-mono);
-      font-size: 12px;
+      font-size: 11.5px;
       font-weight: 600;
       cursor: pointer;
-      transition: all 0.15s ease;
+      transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease;
     }
 
-    .pill-btn:hover {
-      border-color: rgba(118, 185, 0, 0.45);
-      color: #ffffff;
+    .cat-pill:hover {
+      border-color: var(--orange);
+      color: var(--text-primary);
     }
 
-    .pill-btn.active {
-      background: rgba(118, 185, 0, 0.16);
-      border-color: rgba(118, 185, 0, 0.65);
-      color: #a3e635;
+    .cat-pill.active {
+      background: var(--orange-tint);
+      border-color: var(--orange);
+      color: var(--orange);
     }
 
-    .pill-count {
+    .cat-badge {
       padding: 1px 6px;
       border-radius: 999px;
-      background: rgba(15, 23, 42, 0.9);
+      background: rgba(255, 255, 255, 0.08);
       font-size: 10.5px;
-      color: inherit;
     }
 
     /* =========================================================================
@@ -373,114 +474,125 @@
       }
     }
 
-    .viz-card {
+    .piece-card {
       background: var(--bg-card);
       border: 1px solid var(--border-subtle);
-      border-radius: 20px;
-      padding: 20px;
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 16px;
-      backdrop-filter: blur(10px);
+      gap: 18px;
       transition: transform 0.18s ease, border-color 0.18s ease, background 0.18s ease, box-shadow 0.18s ease;
     }
 
-    .viz-card:hover {
+    .piece-card:hover {
       transform: translateY(-3px);
       background: var(--bg-card-hover);
-      border-color: rgba(118, 185, 0, 0.48);
-      box-shadow: 0 18px 40px -14px rgba(0, 0, 0, 0.85);
+      border-color: var(--border-orange);
+      box-shadow: 0 20px 44px rgba(0, 0, 0, 0.85), 0 0 24px rgba(255, 79, 0, 0.12);
     }
 
-    .card-meta-top {
+    .card-header-meta {
       display: flex;
-      flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
       gap: 8px;
       margin-bottom: 10px;
     }
 
-    .cat-tag {
+    .category-tag {
       padding: 3px 9px;
-      border-radius: 7px;
+      border-radius: 6px;
+      background: var(--orange-tint);
+      border: 1px solid var(--border-orange);
       font-family: var(--font-mono);
       font-size: 10.5px;
-      font-weight: 800;
+      font-weight: 700;
       text-transform: uppercase;
-      letter-spacing: 0.05em;
-      background: rgba(16, 185, 129, 0.14);
-      color: #6ee7b7;
-      border: 1px solid rgba(16, 185, 129, 0.32);
+      letter-spacing: 0.06em;
+      color: var(--orange);
     }
 
-    .breadcrumb-trail {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 4px;
+    .slug-meta {
       font-family: var(--font-mono);
       font-size: 11px;
       color: var(--text-dim);
-      margin-bottom: 8px;
     }
 
-    .crumb-link {
-      color: var(--cyan);
-      cursor: pointer;
-      transition: color 0.15s ease;
-    }
-
-    .crumb-link:hover {
-      color: #ffffff;
-      text-decoration: underline;
-    }
-
-    .card-title {
-      font-size: 17.5px;
-      font-weight: 800;
-      line-height: 1.3;
-      color: #ffffff;
-      margin-bottom: 8px;
-    }
-
-    .card-desc {
-      font-size: 13px;
-      line-height: 1.55;
+    .path-crumbs {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 5px;
+      font-family: var(--font-mono);
+      font-size: 11px;
       color: var(--text-muted);
-      display: -webkit-box;
-      -webkit-line-clamp: 3;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
+      margin-bottom: 10px;
     }
 
-    .card-footer-actions {
+    .crumb-btn {
+      background: none;
+      border: none;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--text-secondary);
+      cursor: pointer;
+      padding: 1px 4px;
+      border-radius: 4px;
+      transition: color 0.15s ease, background 0.15s ease;
+    }
+
+    .crumb-btn:hover {
+      color: var(--orange);
+      background: rgba(255, 79, 0, 0.14);
+    }
+
+    .piece-title {
+      font-family: var(--font-editorial);
+      font-size: 19px;
+      font-weight: 800;
+      line-height: 1.28;
+      color: var(--text-primary);
+      margin-bottom: 8px;
+    }
+
+    .piece-sub {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--text-muted);
+    }
+
+    .card-footer {
       padding-top: 14px;
-      border-top: 1px solid rgba(30, 41, 59, 0.85);
+      border-top: 1px solid rgba(255, 255, 255, 0.09);
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 10px;
     }
 
-    .btn-launch {
+    .btn-open {
       display: inline-flex;
       align-items: center;
       gap: 7px;
       padding: 8px 14px;
-      border-radius: 11px;
-      background: linear-gradient(95deg, var(--nv-lime), var(--emerald));
-      color: #041008;
-      font-family: var(--font-sans);
-      font-size: 12.5px;
-      font-weight: 800;
+      border-radius: var(--radius-sm);
+      background: var(--orange);
+      color: #000000;
       text-decoration: none;
-      transition: filter 0.15s ease, transform 0.15s ease;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      transition: background 0.15s ease, transform 0.15s ease;
     }
 
-    .btn-launch:hover {
-      filter: brightness(1.08);
+    .btn-open:hover {
+      background: var(--orange-bright);
       transform: translateY(-1px);
     }
 
@@ -489,35 +601,36 @@
       align-items: center;
       gap: 6px;
       padding: 8px 12px;
-      border-radius: 11px;
-      background: var(--bg-inset);
-      border: 1px solid rgba(51, 65, 85, 0.8);
-      color: #cbd5e1;
+      border-radius: var(--radius-sm);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
       font-family: var(--font-mono);
       font-size: 11px;
-      font-weight: 700;
+      font-weight: 600;
       cursor: pointer;
       transition: border-color 0.15s ease, color 0.15s ease;
     }
 
     .btn-copy-link:hover {
-      border-color: var(--cyan);
-      color: #ffffff;
+      border-color: var(--orange);
+      color: var(--text-primary);
     }
 
     /* =========================================================================
-       HIERARCHICAL FOLDER TREE VIEW
+       FOLDER TREE VIEW
        ========================================================================= */
-    .tree-container {
+    .tree-view {
       margin-top: 22px;
+      display: none;
       background: var(--bg-card);
       border: 1px solid var(--border-subtle);
-      border-radius: 20px;
+      border-radius: var(--radius-lg);
       padding: 20px 22px;
-      display: none;
+      backdrop-filter: blur(14px);
     }
 
-    .tree-container.active {
+    .tree-view.active {
       display: block;
     }
 
@@ -527,18 +640,18 @@
       align-items: center;
       justify-content: space-between;
       gap: 10px;
-      padding-bottom: 14px;
+      padding-bottom: 12px;
       margin-bottom: 14px;
-      border-bottom: 1px solid rgba(30, 41, 59, 0.9);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.09);
       font-family: var(--font-mono);
-      font-size: 12px;
+      font-size: 11.5px;
       color: var(--text-muted);
     }
 
     .tree-branch {
       margin-left: 18px;
       padding-left: 14px;
-      border-left: 1px dashed rgba(71, 85, 105, 0.65);
+      border-left: 1px dashed rgba(255, 79, 0, 0.38);
     }
 
     .tree-root > .tree-branch {
@@ -553,150 +666,94 @@
       gap: 8px;
       padding: 6px 10px;
       margin: 3px 0;
-      border-radius: 9px;
+      border-radius: var(--radius-sm);
       background: transparent;
       border: none;
-      color: #e2e8f0;
+      color: var(--text-primary);
       font-family: var(--font-mono);
-      font-size: 13px;
+      font-size: 12.5px;
       font-weight: 700;
       cursor: pointer;
-      transition: background 0.15s ease;
+      transition: background 0.15s ease, color 0.15s ease;
     }
 
     .tree-folder-btn:hover {
-      background: rgba(30, 41, 59, 0.7);
+      background: rgba(255, 79, 0, 0.12);
+      color: var(--orange);
     }
 
-    .tree-file-row {
+    .tree-file-card {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
       gap: 10px;
-      padding: 8px 12px;
-      margin: 4px 0 4px 10px;
-      border-radius: 11px;
-      background: rgba(7, 12, 22, 0.7);
-      border: 1px solid rgba(30, 41, 59, 0.8);
+      padding: 9px 12px;
+      margin: 5px 0 5px 10px;
+      border-radius: var(--radius-md);
+      background: var(--bg-surface);
+      border: 1px solid rgba(255, 255, 255, 0.08);
       transition: border-color 0.15s ease;
     }
 
-    .tree-file-row:hover {
-      border-color: rgba(118, 185, 0, 0.5);
+    .tree-file-card:hover {
+      border-color: var(--border-orange);
     }
 
     .tree-file-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      color: #ffffff;
-      text-decoration: none;
-      font-size: 13.5px;
+      font-family: var(--font-editorial);
+      font-size: 14.5px;
       font-weight: 700;
+      color: var(--text-primary);
+      text-decoration: none;
     }
 
     .tree-file-link:hover {
-      color: #a3e635;
+      color: var(--orange);
     }
 
-    .tree-slug {
+    .tree-file-path {
       font-family: var(--font-mono);
       font-size: 11px;
       color: var(--text-dim);
+      margin-top: 2px;
     }
 
-    /* Empty State */
+    /* =========================================================================
+       EMPTY STATE, TOAST & FOOTER
+       ========================================================================= */
     .empty-state {
-      margin-top: 24px;
-      padding: 48px 20px;
-      text-align: center;
-      background: var(--bg-card);
-      border: 1px dashed rgba(71, 85, 105, 0.6);
-      border-radius: 20px;
+      margin-top: 22px;
       display: none;
+      text-align: center;
+      padding: 44px 20px;
+      background: var(--bg-card);
+      border: 1px dashed rgba(255, 255, 255, 0.18);
+      border-radius: var(--radius-lg);
     }
 
     .empty-state.visible {
       display: block;
     }
 
-    /* =========================================================================
-       COLLAPSIBLE SETUP & BUILD COMMAND DRAWER
-       ========================================================================= */
-    .setup-drawer {
-      margin-top: 28px;
-      background: var(--bg-surface);
-      border: 1px solid rgba(51, 65, 85, 0.75);
-      border-radius: 20px;
-      padding: 22px 24px;
-      display: none;
-    }
-
-    .setup-drawer.open {
-      display: block;
-    }
-
-    .setup-grid {
-      display: grid;
-      grid-template-columns: repeat(12, minmax(0, 1fr));
-      gap: 18px;
-      margin-top: 14px;
-    }
-
-    .setup-col-7 {
-      grid-column: span 7;
-    }
-
-    .setup-col-5 {
-      grid-column: span 5;
-    }
-
-    @media (max-width: 900px) {
-      .setup-col-7, .setup-col-5 {
-        grid-column: span 12;
-      }
-    }
-
-    .code-block-wrap {
-      position: relative;
-      background: #04070d;
-      border: 1px solid rgba(51, 65, 85, 0.85);
-      border-radius: 14px;
-      padding: 14px 16px;
-      margin-top: 8px;
-    }
-
-    .code-pre {
-      font-family: var(--font-mono);
-      font-size: 11.5px;
-      line-height: 1.55;
-      color: #a3e635;
-      white-space: pre-wrap;
-      word-break: break-all;
-      max-height: 190px;
-      overflow-y: auto;
-    }
-
-    /* Toast Notification */
     .toast {
       position: fixed;
       bottom: 22px;
       right: 22px;
       z-index: 9999;
-      padding: 11px 18px;
-      border-radius: 12px;
-      background: rgba(7, 12, 24, 0.96);
-      border: 1px solid rgba(118, 185, 0, 0.65);
-      color: #a7f3d0;
+      padding: 11px 16px;
+      border-radius: var(--radius-md);
+      background: var(--bg-surface);
+      border: 1px solid var(--orange);
+      color: var(--text-primary);
       font-family: var(--font-mono);
       font-size: 12px;
-      font-weight: 700;
-      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.85);
+      font-weight: 600;
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.9);
       opacity: 0;
-      transform: translateY(12px);
+      transform: translateY(10px);
       pointer-events: none;
-      transition: opacity 0.2s ease, transform 0.2s ease;
+      transition: opacity 0.18s ease, transform 0.18s ease;
     }
 
     .toast.show {
@@ -704,11 +761,10 @@
       transform: translateY(0);
     }
 
-    /* Footer */
-    .hub-footer {
-      margin-top: 40px;
+    .site-footer {
+      margin-top: 42px;
       padding-top: 18px;
-      border-top: 1px solid rgba(30, 41, 59, 0.85);
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
       display: flex;
       flex-wrap: wrap;
       align-items: center;
@@ -719,36 +775,35 @@
       color: var(--text-dim);
     }
   </style>
-<script defer src="https://iggym-pulse.pages.dev/p.js" data-site="stupeo.pages.dev"></script>
 </head>
 <body>
 
   <div class="container">
 
     <!-- Top Editorial Header -->
-    <header class="hero-header gs-reveal">
+    <header class="hero-header">
       <div class="hero-top-row">
         <div>
-          <div class="brand-eyebrow">
-            <span class="live-dot"></span>
-            <span>AUTO-INDEXED REPOSITORY DIRECTORY</span>
+          <div class="kicker-line">
+            <span class="kicker-pill">STUPEO.PAGES.DEV</span>
+            <span class="kicker-repo">GITHUB: IGGYM/STUPEO • MAIN</span>
           </div>
           <h1 class="hero-title">
-            Interactive Visualizations &amp; <span>Market Telemetry</span>
+            VISUALIZATIONS &amp; <span>TELEMETRY</span> HUB
           </h1>
           <p class="hero-subtitle">
-            Drop any single-file <code>.html</code> visualization into a category or nested subdirectory. Cloudflare Pages automatically indexes new pieces into this catalog on every push.
+            Self-contained interactive market &amp; economics pieces from <code>iggym/stupeo</code>. Drop any <code>.html</code> visualization into a category or nested folder and push to index automatically.
           </p>
         </div>
 
         <div class="hero-actions">
-          <div class="source-badge" id="discovery-status">
-            <span>Index:</span>
-            <strong id="discovery-mode-label">Scanning...</strong>
+          <div class="status-pill" aria-live="polite">
+            <span class="status-dot"></span>
+            <span id="index-status">Scanning...</span>
           </div>
 
-          <button id="btn-toggle-setup" type="button" class="btn-outline">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <button id="btn-toggle-setup" type="button" class="btn-action" aria-expanded="false" aria-controls="setup-panel">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#FF4F00" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
               <polyline points="16 18 22 12 16 6"></polyline>
               <polyline points="8 6 2 12 8 18"></polyline>
             </svg>
@@ -758,76 +813,65 @@
       </div>
     </header>
 
-    <!-- Collapsible Cloudflare Pages Setup & Build Command Drawer -->
-    <section id="setup-drawer" class="setup-drawer" aria-label="Cloudflare Pages Build Setup">
-      <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;">
+    <!-- Collapsible Setup & Build Command Panel -->
+    <section id="setup-panel" class="setup-panel" aria-label="Cloudflare Pages Build Setup">
+      <div class="setup-top">
         <div>
-          <h2 style="font-size: 16px; font-weight: 800; color: #ffffff;">Zero-Effort Cloudflare Pages Auto-Discovery Setup</h2>
-          <p style="font-size: 13px; color: var(--text-muted); margin-top: 2px;">
-            Set this single-line Node command as your <strong>Build command</strong> in Cloudflare Pages (<strong>Settings → Builds &amp; deployments</strong>). Leave <strong>Build output directory</strong> as <code>/</code>.
+          <h2 class="setup-title">CLOUDFLARE PAGES <span style="color: var(--orange);">MANIFEST</span> SETUP</h2>
+          <p class="setup-desc">
+            Paste this command into Cloudflare Pages <strong>Build command</strong> and set <strong>Build output directory</strong> to <code>/</code>.
           </p>
         </div>
-        <button id="btn-copy-cmd" type="button" class="btn-outline" style="border-color: rgba(118, 185, 0, 0.5); color: #a3e635;">
+        <button id="btn-copy-build" type="button" class="btn-action" style="border-color: var(--orange); color: var(--orange);">
           Copy Build Command
         </button>
       </div>
 
       <div class="setup-grid">
-        <div class="setup-col-7">
-          <div style="font-family: var(--font-mono); font-size: 11px; color: var(--text-muted); text-transform: uppercase;">
-            1. Cloudflare Pages One-Line Build Command (Generates /manifest.json)
-          </div>
-          <div class="code-block-wrap">
-            <pre id="build-command-text" class="code-pre">node -e 'const fs=require("fs"),path=require("path");const walk=(d,b="")=>fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.name.startsWith(".")?[]:e.isDirectory()?walk(path.join(d,e.name),path.posix.join(b,e.name)):(e.name.endsWith(".html")&&b)?(()=>{const fp=path.join(d,e.name),html=fs.readFileSync(fp,"utf8"),stat=fs.statSync(fp),title=(html.match(/<title>([^<]+)<\/title>/i)||[])[1]||e.name.replace(/[-_]|(\.html$)/g," "),desc=(html.match(/<meta[^>]+name=["\x27]description["\x27][^>]+content=["\x27]([^"\x27]+)["\x27]/i)||html.match(/<meta[^>]+content=["\x27]([^"\x27]+)["\x27][^>]+name=["\x27]description["\x27]/i)||[])[1]||"",segs=b.split("/");return[{segments:segs,category:segs[0],subcategory:segs.slice(1).join(" / "),slug:e.name.replace(/\.html$/,""),title:title.trim(),description:desc.trim(),updatedAt:stat.mtime.toISOString().slice(0,10),path:"/"+path.posix.join(b,e.name)}]})():[]);fs.writeFileSync("manifest.json",JSON.stringify(walk("."),null,2))'</pre>
-          </div>
+        <div class="setup-col-left">
+          <div class="code-caption">One-Line Node Build Command (/manifest.json)</div>
+          <div id="build-cmd-text" class="code-surface">node -e "const fs=require('fs'),p=require('path');const w=(d,b='')=>fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.name.startsWith('.')?[]:e.isDirectory()?w(p.join(d,e.name),p.posix.join(b,e.name)):(e.name.endsWith('.html')&&b)?[{segments:b.split('/'),category:b.split('/')[0],subcategory:b.split('/').slice(1).join(' / '),slug:e.name.replace(/\.html$/i,''),title:(fs.readFileSync(p.join(d,e.name),'utf8').match(/<title>([^<]+)<\/title>/i)||[])[1]||e.name.replace(/\.html$/i,''),path:'/'+p.posix.join(b,e.name)}]:[]);fs.writeFileSync('manifest.json',JSON.stringify(w('.'),null,2))"</div>
         </div>
 
-        <div class="setup-col-5">
-          <div style="font-family: var(--font-mono); font-size: 11px; color: var(--text-muted); text-transform: uppercase;">
-            2. Recommended Nested Repository Layout
-          </div>
-          <div class="code-block-wrap">
-            <pre class="code-pre" style="color: #cbd5e1;">/
-├── index.html          <span style="color:#64748b;"># This hub page</span>
-├── manifest.json       <span style="color:#76b900;"># Auto-built on push</span>
-├── markets/
-│   └── semiconductors/
-│       └── 2026/
-│           └── jensen-return.html
-├── ai-economics/
-│   └── hyperscaler-capex.html
-└── og-images/          <span style="color:#64748b;"># Optional PNG cards</span></pre>
-          </div>
+        <div class="setup-col-right">
+          <div class="code-caption">Nested Repository Layout</div>
+          <div class="code-surface" style="color: var(--text-secondary);">/
+├── index.html          <span style="color: var(--text-dim);"># Root hub</span>
+├── manifest.json       <span style="color: var(--orange);"># Auto-built</span>
+└── markets/
+    └── semiconductors/
+        └── 2026/
+            └── jensen-return.html</div>
         </div>
       </div>
     </section>
 
     <!-- Search, View Toggle & Category Filter Pills -->
-    <section class="controls-section gs-reveal">
-      <div class="search-and-view">
+    <section class="controls-wrap" aria-label="Catalog Filters">
+      <div class="toolbar">
         <div class="search-box">
-          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <svg class="search-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="11" cy="11" r="8"></circle>
             <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
           </svg>
-          <input id="search-input" type="search" class="search-input" placeholder="Search titles, categories, nested folders, or keywords..." autocomplete="off" />
-          <span class="kbd-shortcut">/</span>
+          <input id="search-input" type="search" class="search-input" placeholder="Search titles, categories, folders, or slugs..." autocomplete="off" />
+          <span class="search-kbd">/</span>
         </div>
 
-        <div class="right-controls">
-          <span id="result-counter" class="result-counter">0 items</span>
+        <div class="toolbar-right">
+          <span id="piece-count" class="piece-count">0 pieces</span>
 
-          <div class="view-switcher" role="tablist" aria-label="Catalog View Mode">
-            <button id="btn-view-grid" type="button" class="view-btn active">
+          <div class="view-switcher" role="tablist" aria-label="View Mode">
+            <button id="btn-grid-view" type="button" class="view-tab active" role="tab" aria-selected="true">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3">
                 <rect x="3" y="3" width="7" height="7"></rect>
                 <rect x="14" y="3" width="7" height="7"></rect>
                 <rect x="14" y="14" width="7" height="7"></rect>
                 <rect x="3" y="14" width="7" height="7"></rect>
               </svg>
-              <span>Grid</span>
+              <span>Grid View</span>
             </button>
-            <button id="btn-view-tree" type="button" class="view-btn">
+            <button id="btn-tree-view" type="button" class="view-tab" role="tab" aria-selected="false">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3">
                 <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path>
               </svg>
@@ -837,20 +881,19 @@
         </div>
       </div>
 
-      <!-- Dynamic Category & Breadcrumb Filter Pills -->
-      <div id="filter-bar" class="filter-bar" role="navigation" aria-label="Category Filters"></div>
+      <div id="category-pills" class="pills-bar" role="navigation" aria-label="Category Filters"></div>
     </section>
 
     <!-- Grid View Container -->
     <main id="cards-grid" class="cards-grid"></main>
 
     <!-- Folder Tree View Container -->
-    <section id="tree-container" class="tree-container" aria-label="Hierarchical Directory Tree">
+    <section id="tree-view" class="tree-view" aria-label="Directory Tree View">
       <div class="tree-header">
-        <span>REPOSITORY DIRECTORY TREE (ALL DEPTHS)</span>
-        <div style="display: flex; gap: 10px;">
-          <button id="btn-expand-all" type="button" class="btn-copy-link">Expand All</button>
-          <button id="btn-collapse-all" type="button" class="btn-copy-link">Collapse All</button>
+        <span>REPOSITORY FOLDER TREE // NESTED SUBDIRECTORIES</span>
+        <div style="display: flex; gap: 8px;">
+          <button id="btn-expand-tree" type="button" class="btn-copy-link">Expand All</button>
+          <button id="btn-collapse-tree" type="button" class="btn-copy-link">Collapse All</button>
         </div>
       </div>
       <div id="tree-root" class="tree-root"></div>
@@ -858,182 +901,198 @@
 
     <!-- Empty Filter State -->
     <div id="empty-state" class="empty-state">
-      <h3 style="font-size: 16px; font-weight: 800; color: #ffffff; margin-bottom: 6px;">No matching visualizations found</h3>
-      <p style="font-size: 13px; color: var(--text-muted); margin-bottom: 14px;">Try clearing your search query or switching back to all categories.</p>
-      <button id="btn-reset-filters" type="button" class="btn-outline" style="margin: 0 auto;">Reset Filters</button>
+      <p style="font-family: var(--font-editorial); font-size: 16px; font-weight: 700; color: #fff; margin-bottom: 6px;">
+        No pieces match your current filter.
+      </p>
+      <p style="font-family: var(--font-mono); font-size: 12px; color: var(--text-muted); margin-bottom: 14px;">
+        Clear the search query or reset active folder and category filters.
+      </p>
+      <button id="btn-reset-filters" type="button" class="btn-action" style="margin: 0 auto; border-color: var(--orange); color: var(--orange);">
+        Reset Filters
+      </button>
     </div>
 
     <!-- Footer -->
-    <footer class="hub-footer">
-      <div>Hosted on Cloudflare Pages • Zero-dependency static directory index</div>
-      <div id="footer-repo-info">Tip: Append <code>?owner=iggym&amp;repo=your-repo</code> to preview any GitHub repo</div>
+    <footer class="site-footer">
+      <div>STUPEO.PAGES.DEV // IGGYM/STUPEO</div>
+      <div>INDEX: /MANIFEST.JSON → SEED &amp; GITHUB TREES API FALLBACK</div>
     </footer>
 
   </div>
 
-  <!-- Toast Banner -->
-  <div id="toast" class="toast" role="status"></div>
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
   <script>
     (() => {
       // =========================================================================
-      // 1. BUILT-IN FALLBACK CATALOG (Used only when offline / local preview)
+      // 1. REPOSITORY & SEED FALLBACK SCHEMA
       // =========================================================================
-      const DEMO_CATALOG = [
+      const REPO_OWNER = 'iggym';
+      const REPO_NAME = 'stupeo';
+      const REPO_BRANCH = 'main';
+
+      // Exact manifest.json seed fallback entry
+      const SEED_MANIFEST = [
         {
           segments: ['markets', 'semiconductors', '2026'],
           category: 'markets',
           subcategory: 'semiconductors / 2026',
           slug: 'jensen-return',
-          title: 'The Trillion-Dollar Return: Jensen Huang’s Reinstatement (+$952B Record)',
-          description: 'Interactive market shockwave analysis of Nov 23, 2026: NVDA +31.48% close (+$952B gain, +$990B peak), QQQ ~+8% open gap, SOXX +15%, and geographic revenue shift.',
-          updatedAt: '2026-11-23',
+          title: 'The Trillion-Dollar Return: Jensen Huang & NVDA Market Shockwave (Nov 23, 2026)',
           path: '/markets/semiconductors/2026/jensen-return.html'
-        },
-        {
-          segments: ['ai-economics', 'infrastructure'],
-          category: 'ai-economics',
-          subcategory: 'infrastructure',
-          slug: 'hyperscaler-capex-vs-dotcom',
-          title: 'AI Hyperscaler Capex vs. 1999 Telecom Vendor Financing',
-          description: 'Comparative balance-sheet telemetry examining circular GPU financing commitments against late-1990s Lucent, Nortel, and Cisco vendor-financed router buildouts.',
-          updatedAt: '2026-11-18',
-          path: '/ai-economics/infrastructure/hyperscaler-capex-vs-dotcom.html'
-        },
-        {
-          segments: ['geopolitics', 'supply-chains'],
-          category: 'geopolitics',
-          subcategory: 'supply-chains',
-          slug: 'national-champions-compute-map',
-          title: 'National Champions vs. Sovereign Compute Clusters',
-          description: 'Tracking global AI compute concentration across U.S. hyperscalers, East Asian foundry hubs, and sovereign cluster deployments.',
-          updatedAt: '2026-11-10',
-          path: '/geopolitics/supply-chains/national-champions-compute-map.html'
         }
       ];
 
       // =========================================================================
-      // 2. APPLICATION STATE
+      // 2. APPLICATION STATE & DOM ELEMENTS
       // =========================================================================
-      let allItems = [];
+      let catalog = [];
       let activeCategory = 'ALL';
-      let activeSegmentPrefix = '';
+      let activeFolderPrefix = '';
       let searchQuery = '';
       let viewMode = 'grid'; // 'grid' | 'tree'
 
+      const indexStatusEl = document.getElementById('index-status');
+      const categoryPillsEl = document.getElementById('category-pills');
       const cardsGridEl = document.getElementById('cards-grid');
-      const treeContainerEl = document.getElementById('tree-container');
+      const treeViewEl = document.getElementById('tree-view');
       const treeRootEl = document.getElementById('tree-root');
-      const filterBarEl = document.getElementById('filter-bar');
-      const resultCounterEl = document.getElementById('result-counter');
+      const pieceCountEl = document.getElementById('piece-count');
       const emptyStateEl = document.getElementById('empty-state');
       const searchInputEl = document.getElementById('search-input');
-      const discoveryModeLabelEl = document.getElementById('discovery-mode-label');
       const toastEl = document.getElementById('toast');
 
       let toastTimer = null;
-      function showToast(msg) {
+      function notify(msg) {
         toastEl.textContent = msg;
         toastEl.classList.add('show');
         clearTimeout(toastTimer);
-        toastTimer = setTimeout(() => toastEl.classList.remove('show'), 2800);
+        toastTimer = setTimeout(() => {
+          toastEl.classList.remove('show');
+        }, 2500);
+      }
+
+      // Immediately resolve #index-status badge so it never stays stuck on Scanning...
+      function updateIndexStatus(count) {
+        if (indexStatusEl) {
+          indexStatusEl.textContent = `${count} Indexed`;
+        }
       }
 
       // =========================================================================
-      // 3. DUAL-MODE AUTOMATIC DISCOVERY ENGINE (/manifest.json -> GitHub API)
+      // 3. NORMALIZATION & CATALOG LOADER (/manifest.json -> Seed & GitHub API)
       // =========================================================================
+      function formatSlugTitle(slug) {
+        return String(slug || '')
+          .replace(/\.html$/i, '')
+          .replace(/[-_]+/g, ' ')
+          .replace(/\b\w/g, ch => ch.toUpperCase())
+          .trim() || 'Interactive Piece';
+      }
+
       function normalizeItem(raw) {
-        const cleanPath = raw.path.startsWith('/') ? raw.path : `/${raw.path}`;
-        const parts = cleanPath.replace(/^\//, '').split('/');
-        const filename = parts.pop() || 'index.html';
-        const segments = Array.isArray(raw.segments) && raw.segments.length ? raw.segments : parts;
-        const category = raw.category || segments[0] || 'general';
-        const subcategory = raw.subcategory !== undefined ? raw.subcategory : segments.slice(1).join(' / ');
-        const slug = raw.slug || filename.replace(/\.html$/i, '');
-        const fallbackTitle = slug
-          .split(/[-_]+/)
-          .map(w => w.charAt(0).toUpperCase() + w.slice(1))
-          .join(' ');
+        const rawPath = String(raw.path || raw.url || '').trim();
+        const filePath = rawPath
+          ? (rawPath.startsWith('/') ? rawPath : `/${rawPath}`)
+          : '/markets/semiconductors/2026/jensen-return.html';
+
+        const cleanUrl = filePath.replace(/\.html$/i, '');
+        const parts = filePath.replace(/^\/+/, '').split('/').filter(Boolean);
+        const filename = parts.length > 1 ? parts[parts.length - 1] : `${raw.slug || 'piece'}.html`;
+        const folderParts = parts.length > 1 ? parts.slice(0, -1) : [];
+
+        const segments = Array.isArray(raw.segments) && raw.segments.length > 0
+          ? raw.segments.map(String)
+          : folderParts;
+
+        const category = raw.category ? String(raw.category) : (segments[0] || 'general');
+        const subcategory = raw.subcategory !== undefined
+          ? String(raw.subcategory)
+          : segments.slice(1).join(' / ');
+        const slug = raw.slug ? String(raw.slug) : filename.replace(/\.html$/i, '');
+        const title = raw.title ? String(raw.title).trim() : formatSlugTitle(slug);
 
         return {
           segments,
           category,
           subcategory,
           slug,
-          title: raw.title || fallbackTitle,
-          description: raw.description || `Interactive visualization located at ${cleanPath}`,
-          updatedAt: raw.updatedAt || '',
-          path: cleanPath
+          title,
+          path: filePath,
+          url: cleanUrl
         };
       }
 
-      async function discoverCatalog() {
-        const params = new URLSearchParams(window.location.search);
-        const ownerParam = params.get('owner');
-        const repoParam = params.get('repo');
-
-        // 1. Primary: Fetch Cloudflare Pages /manifest.json (unless ?owner=&repo= explicitly overrides)
-        if (!ownerParam && !repoParam) {
-          try {
-            const res = await fetch('/manifest.json', { cache: 'no-cache' });
-            if (res.ok) {
-              const data = await res.json();
-              if (Array.isArray(data) && data.length > 0) {
-                discoveryModeLabelEl.textContent = '/manifest.json (Edge)';
-                return data.map(normalizeItem);
-              }
+      async function fetchCatalog() {
+        // 1. Primary: /manifest.json with cache-busting query string
+        try {
+          const res = await fetch(`/manifest.json?ts=${Date.now()}`, { cache: 'no-store' });
+          if (res.ok) {
+            const json = await res.json();
+            if (Array.isArray(json) && json.length > 0) {
+              const items = json.map(normalizeItem);
+              updateIndexStatus(items.length);
+              return items;
             }
-          } catch (_) {
-            // Fall through to GitHub Trees API
           }
+        } catch (_) {
+          // Fall back to GitHub Trees API / seed catalog
         }
 
-        // 2. Secondary: Recursive GitHub Trees API
-        const inferredOwner = ownerParam || (window.location.hostname.endsWith('.github.io') ? window.location.hostname.split('.')[0] : 'iggym');
-        const inferredRepo = repoParam || (window.location.hostname.endsWith('.github.io') && window.location.pathname.split('/')[1] ? window.location.pathname.split('/')[1] : 'visuals');
-
+        // 2. Fallback: GitHub Recursive Trees API for iggym/stupeo
         try {
-          const ghUrl = `https://api.github.com/repos/${encodeURIComponent(inferredOwner)}/${encodeURIComponent(inferredRepo)}/git/trees/main?recursive=1`;
-          const ghRes = await fetch(ghUrl);
+          const apiUrl = `https://api.github.com/repos/${REPO_OWNER}/${REPO_NAME}/git/trees/${REPO_BRANCH}?recursive=1`;
+          const ghRes = await fetch(apiUrl);
           if (ghRes.ok) {
             const payload = await ghRes.json();
             if (Array.isArray(payload.tree)) {
-              const htmlNodes = payload.tree.filter(node =>
+              const htmlFiles = payload.tree.filter(node =>
                 node.type === 'blob' &&
+                typeof node.path === 'string' &&
                 node.path.toLowerCase().endsWith('.html') &&
                 node.path.includes('/')
               );
-              if (htmlNodes.length > 0) {
-                discoveryModeLabelEl.textContent = `GitHub (${inferredOwner}/${inferredRepo})`;
-                return htmlNodes.map(node => normalizeItem({ path: `/${node.path}` }));
+              if (htmlFiles.length > 0) {
+                const items = htmlFiles.map(node => normalizeItem({ path: `/${node.path}` }));
+                updateIndexStatus(items.length);
+                return items;
               }
             }
           }
         } catch (_) {
-          // Fall through to built-in preview catalog
+          // Fall back to seed manifest entry
         }
 
-        // 3. Local / Offline Preview Catalog
-        discoveryModeLabelEl.textContent = 'Preview Catalog';
-        return DEMO_CATALOG.map(normalizeItem);
+        // 3. Seed Fallback Entry
+        const seedItems = SEED_MANIFEST.map(normalizeItem);
+        updateIndexStatus(seedItems.length);
+        return seedItems;
       }
 
       // =========================================================================
-      // 4. FILTERING & RENDERING (GRID + HIERARCHICAL TREE)
+      // 4. FILTERING, PILLS, GRID VIEW & FOLDER TREE VIEW
       // =========================================================================
       function getFilteredItems() {
-        return allItems.filter(item => {
+        return catalog.filter(item => {
           if (activeCategory !== 'ALL' && item.category !== activeCategory) {
             return false;
           }
-          if (activeSegmentPrefix) {
-            const itemPrefix = item.segments.join('/');
-            if (itemPrefix !== activeSegmentPrefix && !itemPrefix.startsWith(`${activeSegmentPrefix}/`)) {
+          if (activeFolderPrefix) {
+            const itemFolder = item.segments.join('/');
+            if (itemFolder !== activeFolderPrefix && !itemFolder.startsWith(`${activeFolderPrefix}/`)) {
               return false;
             }
           }
           if (searchQuery) {
-            const haystack = `${item.title} ${item.description} ${item.category} ${item.subcategory} ${item.slug} ${item.path}`.toLowerCase();
+            const haystack = [
+              item.title,
+              item.category,
+              item.subcategory,
+              item.slug,
+              item.path,
+              item.url
+            ].join(' ').toLowerCase();
             if (!haystack.includes(searchQuery)) {
               return false;
             }
@@ -1044,114 +1103,108 @@
 
       function renderCategoryPills() {
         const counts = {};
-        allItems.forEach(item => {
+        catalog.forEach(item => {
           counts[item.category] = (counts[item.category] || 0) + 1;
         });
 
         const categories = Object.keys(counts).sort();
-        const pillsHtml = [
-          `<button type="button" class="pill-btn ${activeCategory === 'ALL' && !activeSegmentPrefix ? 'active' : ''}" data-cat="ALL">
+        const pills = [
+          `<button type="button" class="cat-pill ${activeCategory === 'ALL' && !activeFolderPrefix ? 'active' : ''}" data-category="ALL">
             <span>All</span>
-            <span class="pill-count">${allItems.length}</span>
+            <span class="cat-badge">${catalog.length}</span>
           </button>`,
           ...categories.map(cat => `
-            <button type="button" class="pill-btn ${activeCategory === cat && !activeSegmentPrefix ? 'active' : ''}" data-cat="${escapeHtml(cat)}">
+            <button type="button" class="cat-pill ${activeCategory === cat && !activeFolderPrefix ? 'active' : ''}" data-category="${escapeHtml(cat)}">
               <span>${escapeHtml(cat)}</span>
-              <span class="pill-count">${counts[cat]}</span>
+              <span class="cat-badge">${counts[cat]}</span>
             </button>
           `)
         ];
 
-        if (activeSegmentPrefix) {
-          pillsHtml.push(`
-            <button type="button" class="pill-btn active" data-clear-prefix="1" title="Click to clear subfolder filter">
-              <span>Folder: ${escapeHtml(activeSegmentPrefix)} ✕</span>
+        if (activeFolderPrefix) {
+          pills.push(`
+            <button type="button" class="cat-pill active" data-clear-folder="1" title="Clear subfolder filter">
+              <span>Folder: /${escapeHtml(activeFolderPrefix)} ✕</span>
             </button>
           `);
         }
 
-        filterBarEl.innerHTML = pillsHtml.join('');
+        categoryPillsEl.innerHTML = pills.join('');
 
-        filterBarEl.querySelectorAll('[data-cat]').forEach(btn => {
+        categoryPillsEl.querySelectorAll('[data-category]').forEach(btn => {
           btn.addEventListener('click', () => {
-            activeCategory = btn.dataset.cat;
-            activeSegmentPrefix = '';
-            renderAll();
+            activeCategory = btn.dataset.category;
+            activeFolderPrefix = '';
+            render();
           });
         });
 
-        const clearPrefixBtn = filterBarEl.querySelector('[data-clear-prefix]');
-        if (clearPrefixBtn) {
-          clearPrefixBtn.addEventListener('click', () => {
-            activeSegmentPrefix = '';
-            renderAll();
+        const clearBtn = categoryPillsEl.querySelector('[data-clear-folder]');
+        if (clearBtn) {
+          clearBtn.addEventListener('click', () => {
+            activeFolderPrefix = '';
+            render();
           });
         }
       }
 
-      function renderGridView(items) {
+      function renderGrid(items) {
         cardsGridEl.innerHTML = items.map(item => {
-          const cleanUrl = item.path.replace(/\.html$/i, '');
-          const breadcrumbHtml = item.segments.map((seg, idx) => {
+          const crumbs = item.segments.map((seg, idx) => {
             const prefix = item.segments.slice(0, idx + 1).join('/');
-            return `<span class="crumb-link" data-prefix="${escapeHtml(prefix)}" title="Filter by /${escapeHtml(prefix)}">${escapeHtml(seg)}</span>`;
-          }).join('<span>/</span>');
+            return `<button type="button" class="crumb-btn" data-prefix="${escapeHtml(prefix)}" title="Filter by /${escapeHtml(prefix)}">${escapeHtml(seg)}</button>`;
+          }).join('<span style="color: var(--text-dim);">/</span>');
 
           return `
-            <article class="viz-card">
+            <article class="piece-card">
               <div>
-                <div class="card-meta-top">
-                  <span class="cat-tag">${escapeHtml(item.category)}</span>
-                  ${item.updatedAt ? `<span style="font-family:var(--font-mono); font-size:11px; color:var(--text-dim);">${escapeHtml(item.updatedAt)}</span>` : ''}
+                <div class="card-header-meta">
+                  <span class="category-tag">${escapeHtml(item.category)}</span>
+                  <span class="slug-meta">${escapeHtml(item.slug)}</span>
                 </div>
 
-                <div class="breadcrumb-trail" aria-label="Directory path">
-                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" style="margin-right:2px;">
+                <div class="path-crumbs" aria-label="Directory path">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#FF4F00" stroke-width="2.2">
                     <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path>
                   </svg>
-                  ${breadcrumbHtml}
+                  ${crumbs}
                 </div>
 
-                <h2 class="card-title">${escapeHtml(item.title)}</h2>
-                <p class="card-desc">${escapeHtml(item.description)}</p>
+                <h2 class="piece-title">${escapeHtml(item.title)}</h2>
+                <p class="piece-sub">${escapeHtml(item.path)}</p>
               </div>
 
-              <div class="card-footer-actions">
-                <a href="${escapeHtml(cleanUrl)}" class="btn-launch">
-                  <span>Open Visualization</span>
-                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                    <line x1="7" y1="17" x2="17" y2="7"></line>
-                    <polyline points="7 7 17 7 17 17"></polyline>
-                  </svg>
+              <div class="card-footer">
+                <a href="${escapeHtml(item.url)}" class="btn-open">
+                  <span>Open Piece</span>
+                  <span aria-hidden="true">↗</span>
                 </a>
 
-                <button type="button" class="btn-copy-link" data-copy-path="${escapeHtml(cleanUrl)}" title="Copy full URL for X reply">
+                <button type="button" class="btn-copy-link" data-x-url="${escapeHtml(item.url)}" title="Copy extensionless URL for X">
                   <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
                     <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
                     <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
                   </svg>
-                  <span>Copy Link</span>
+                  <span>Copy X Link</span>
                 </button>
               </div>
             </article>
           `;
         }).join('');
 
-        // Bind breadcrumb clicks to filter by nested directory
-        cardsGridEl.querySelectorAll('.crumb-link').forEach(el => {
-          el.addEventListener('click', () => {
-            const prefix = el.dataset.prefix;
+        cardsGridEl.querySelectorAll('.crumb-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const prefix = btn.dataset.prefix;
             activeCategory = prefix.split('/')[0];
-            activeSegmentPrefix = prefix;
-            renderAll();
+            activeFolderPrefix = prefix;
+            render();
           });
         });
 
-        bindCopyButtons(cardsGridEl);
+        bindCopyXButtons(cardsGridEl);
       }
 
-      // Build recursive nested directory tree from arbitrary folder depth
-      function buildTreeStructure(items) {
+      function buildTree(items) {
         const root = { folders: {}, files: [] };
         items.forEach(item => {
           let cursor = root;
@@ -1166,7 +1219,7 @@
         return root;
       }
 
-      function renderTreeNode(node, depth = 0) {
+      function renderTreeNodes(node) {
         const folderNames = Object.keys(node.folders).sort();
         let html = '';
 
@@ -1175,36 +1228,29 @@
           html += `
             <div class="tree-branch">
               <button type="button" class="tree-folder-btn" data-folder-toggle="1" aria-expanded="true">
-                <span class="folder-caret">▾</span>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fbbf24" stroke-width="2.2">
+                <span class="caret">▾</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#FF4F00" stroke-width="2.2">
                   <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path>
                 </svg>
                 <span>${escapeHtml(name)}/</span>
               </button>
               <div class="tree-children">
-                ${renderTreeNode(child, depth + 1)}
+                ${renderTreeNodes(child)}
               </div>
             </div>
           `;
         });
 
         node.files.forEach(file => {
-          const cleanUrl = file.path.replace(/\.html$/i, '');
           html += `
-            <div class="tree-file-row">
+            <div class="tree-file-card">
               <div>
-                <a href="${escapeHtml(cleanUrl)}" class="tree-file-link">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.2">
-                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
-                    <polyline points="14 2 14 8 20 8"></polyline>
-                  </svg>
-                  <span>${escapeHtml(file.title)}</span>
-                </a>
-                <div class="tree-slug" style="margin-left: 22px;">${escapeHtml(file.path)}</div>
+                <a href="${escapeHtml(file.url)}" class="tree-file-link">${escapeHtml(file.title)}</a>
+                <div class="tree-file-path">${escapeHtml(file.path)}</div>
               </div>
-              <div style="display:flex; align-items:center; gap:8px;">
-                <button type="button" class="btn-copy-link" data-copy-path="${escapeHtml(cleanUrl)}">Copy Link</button>
-                <a href="${escapeHtml(cleanUrl)}" class="btn-launch" style="padding:6px 11px; font-size:11.5px;">Open →</a>
+              <div style="display: flex; align-items: center; gap: 8px;">
+                <button type="button" class="btn-copy-link" data-x-url="${escapeHtml(file.url)}">Copy X Link</button>
+                <a href="${escapeHtml(file.url)}" class="btn-open">Open ↗</a>
               </div>
             </div>
           `;
@@ -1213,15 +1259,15 @@
         return html;
       }
 
-      function renderTreeView(items) {
-        const treeData = buildTreeStructure(items);
-        treeRootEl.innerHTML = renderTreeNode(treeData);
+      function renderTree(items) {
+        const treeData = buildTree(items);
+        treeRootEl.innerHTML = renderTreeNodes(treeData);
 
         treeRootEl.querySelectorAll('[data-folder-toggle]').forEach(btn => {
           btn.addEventListener('click', () => {
             const expanded = btn.getAttribute('aria-expanded') === 'true';
             btn.setAttribute('aria-expanded', String(!expanded));
-            btn.querySelector('.folder-caret').textContent = expanded ? '▸' : '▾';
+            btn.querySelector('.caret').textContent = expanded ? '▸' : '▾';
             const childrenEl = btn.nextElementSibling;
             if (childrenEl) {
               childrenEl.style.display = expanded ? 'none' : 'block';
@@ -1229,17 +1275,17 @@
           });
         });
 
-        bindCopyButtons(treeRootEl);
+        bindCopyXButtons(treeRootEl);
       }
 
-      function renderAll() {
+      function render() {
         renderCategoryPills();
         const filtered = getFilteredItems();
-        resultCounterEl.textContent = `${filtered.length} ${filtered.length === 1 ? 'piece' : 'pieces'}`;
+        pieceCountEl.textContent = `${filtered.length} ${filtered.length === 1 ? 'piece' : 'pieces'}`;
 
         if (filtered.length === 0) {
           cardsGridEl.style.display = 'none';
-          treeContainerEl.classList.remove('active');
+          treeViewEl.classList.remove('active');
           emptyStateEl.classList.add('visible');
           return;
         }
@@ -1248,44 +1294,47 @@
 
         if (viewMode === 'grid') {
           cardsGridEl.style.display = 'grid';
-          treeContainerEl.classList.remove('active');
-          renderGridView(filtered);
+          treeViewEl.classList.remove('active');
+          renderGrid(filtered);
         } else {
           cardsGridEl.style.display = 'none';
-          treeContainerEl.classList.add('active');
-          renderTreeView(filtered);
+          treeViewEl.classList.add('active');
+          renderTree(filtered);
         }
       }
 
       // =========================================================================
-      // 5. CLIPBOARD HELPER (IFRAME-SAFE execCommand FALLBACK)
+      // 5. CLIPBOARD & ESCAPING HELPERS
       // =========================================================================
-      function copyTextToClipboard(text, successMsg) {
-        const textarea = document.createElement('textarea');
-        textarea.value = text;
-        textarea.setAttribute('readonly', '');
-        textarea.style.position = 'fixed';
-        textarea.style.left = '-9999px';
-        document.body.appendChild(textarea);
-        textarea.select();
+      function copyText(text, message) {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
 
         try {
           document.execCommand('copy');
-          showToast(successMsg);
+          notify(message);
         } catch (_) {
           if (navigator.clipboard && navigator.clipboard.writeText) {
-            navigator.clipboard.writeText(text).then(() => showToast(successMsg));
+            navigator.clipboard.writeText(text).then(() => notify(message));
           }
         } finally {
-          document.body.removeChild(textarea);
+          document.body.removeChild(ta);
         }
       }
 
-      function bindCopyButtons(scopeEl) {
-        scopeEl.querySelectorAll('[data-copy-path]').forEach(btn => {
+      function bindCopyXButtons(scope) {
+        scope.querySelectorAll('[data-x-url]').forEach(btn => {
           btn.addEventListener('click', () => {
-            const fullUrl = `${window.location.origin}${btn.dataset.copyPath}`;
-            copyTextToClipboard(fullUrl, `Copied X reply URL: ${fullUrl}`);
+            const origin = window.location.origin && window.location.origin !== 'null'
+              ? window.location.origin
+              : 'https://stupeo.pages.dev';
+            const shareUrl = `${origin}${btn.dataset.xUrl}`;
+            copyText(shareUrl, `Copied X link: ${shareUrl}`);
           });
         });
       }
@@ -1304,10 +1353,9 @@
       // =========================================================================
       searchInputEl.addEventListener('input', (e) => {
         searchQuery = e.target.value.trim().toLowerCase();
-        renderAll();
+        render();
       });
 
-      // Press '/' anywhere outside inputs to focus search
       document.addEventListener('keydown', (e) => {
         if (e.key === '/' && document.activeElement !== searchInputEl) {
           e.preventDefault();
@@ -1316,74 +1364,72 @@
           searchInputEl.value = '';
           searchQuery = '';
           searchInputEl.blur();
-          renderAll();
+          render();
         }
       });
 
-      const btnViewGrid = document.getElementById('btn-view-grid');
-      const btnViewTree = document.getElementById('btn-view-tree');
+      const gridTab = document.getElementById('btn-grid-view');
+      const treeTab = document.getElementById('btn-tree-view');
 
-      btnViewGrid.addEventListener('click', () => {
+      gridTab.addEventListener('click', () => {
         viewMode = 'grid';
-        btnViewGrid.classList.add('active');
-        btnViewTree.classList.remove('active');
-        renderAll();
+        gridTab.classList.add('active');
+        gridTab.setAttribute('aria-selected', 'true');
+        treeTab.classList.remove('active');
+        treeTab.setAttribute('aria-selected', 'false');
+        render();
       });
 
-      btnViewTree.addEventListener('click', () => {
+      treeTab.addEventListener('click', () => {
         viewMode = 'tree';
-        btnViewTree.classList.add('active');
-        btnViewGrid.classList.remove('active');
-        renderAll();
+        treeTab.classList.add('active');
+        treeTab.setAttribute('aria-selected', 'true');
+        gridTab.classList.remove('active');
+        gridTab.setAttribute('aria-selected', 'false');
+        render();
       });
 
       document.getElementById('btn-reset-filters').addEventListener('click', () => {
         activeCategory = 'ALL';
-        activeSegmentPrefix = '';
+        activeFolderPrefix = '';
         searchQuery = '';
         searchInputEl.value = '';
-        renderAll();
+        render();
       });
 
-      document.getElementById('btn-toggle-setup').addEventListener('click', () => {
-        document.getElementById('setup-drawer').classList.toggle('open');
+      const setupPanel = document.getElementById('setup-panel');
+      const setupToggleBtn = document.getElementById('btn-toggle-setup');
+      setupToggleBtn.addEventListener('click', () => {
+        const isOpen = setupPanel.classList.toggle('open');
+        setupToggleBtn.setAttribute('aria-expanded', String(isOpen));
       });
 
-      document.getElementById('btn-copy-cmd').addEventListener('click', () => {
-        const cmd = document.getElementById('build-command-text').textContent.trim();
-        copyTextToClipboard(cmd, 'Copied Cloudflare Pages build command to clipboard');
+      document.getElementById('btn-copy-build').addEventListener('click', () => {
+        const cmd = document.getElementById('build-cmd-text').textContent.trim();
+        copyText(cmd, 'Copied Cloudflare Pages build command');
       });
 
-      document.getElementById('btn-expand-all').addEventListener('click', () => {
+      document.getElementById('btn-expand-tree').addEventListener('click', () => {
         treeRootEl.querySelectorAll('[data-folder-toggle]').forEach(btn => {
           btn.setAttribute('aria-expanded', 'true');
-          btn.querySelector('.folder-caret').textContent = '▾';
+          btn.querySelector('.caret').textContent = '▾';
           if (btn.nextElementSibling) btn.nextElementSibling.style.display = 'block';
         });
       });
 
-      document.getElementById('btn-collapse-all').addEventListener('click', () => {
+      document.getElementById('btn-collapse-tree').addEventListener('click', () => {
         treeRootEl.querySelectorAll('[data-folder-toggle]').forEach(btn => {
           btn.setAttribute('aria-expanded', 'false');
-          btn.querySelector('.folder-caret').textContent = '▸';
+          btn.querySelector('.caret').textContent = '▸';
           if (btn.nextElementSibling) btn.nextElementSibling.style.display = 'none';
         });
       });
 
-      // Boot catalog discovery
-      discoverCatalog().then(items => {
-        allItems = items;
-        renderAll();
-
-        if (window.gsap) {
-          gsap.from('.gs-reveal', {
-            y: 14,
-            opacity: 0,
-            duration: 0.55,
-            stagger: 0.08,
-            ease: 'power3.out'
-          });
-        }
+      // Boot immediately and update #index-status
+      fetchCatalog().then(items => {
+        catalog = items;
+        updateIndexStatus(items.length);
+        render();
       });
     })();
   </script>
